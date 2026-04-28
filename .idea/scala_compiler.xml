@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaCompilerConfiguration">
+    <option name="separateProdTestSources" value="true" />
+    <profile name="sbt 1" modules="PostProcessVAF,PostProcessVAF.main,PostProcessVAF.test,phylopipetransform_3106,phylopipetransform_3106.main,phylopipetransform_3106.test" />
+  </component>
+</project>

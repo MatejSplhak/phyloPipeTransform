@@ -1,0 +1,351 @@
+run	merge_triggered	raw_n_clusters	non_merged_n_clusters	merged_n_clusters
+sub70_seed42	True	12	12	10.0
+sub70_seed123	True	13	13	10.0
+sub70_seed256	True	11	11	10.0
+sub70_seed389	True	12	12	10.0
+sub70_seed512	True	12	12	9.0
+sub70_seed637	True	12	12	10.0
+sub70_seed741	True	12	12	10.0
+sub70_seed853	True	11	11	10.0
+sub70_seed964	False	11	11	
+sub70_seed1087	True	12	12	10.0
+sub70_seed1201	True	14	14	12.0
+sub70_seed1342	True	12	12	10.0
+sub70_seed1478	True	14	14	11.0
+sub70_seed1593	True	12	12	10.0
+sub70_seed1717	True	11	11	10.0
+sub70_seed1834	True	12	12	10.0
+sub70_seed1956	True	11	11	10.0
+sub70_seed2073	True	12	12	9.0
+sub70_seed2198	False	11	11	
+sub70_seed2314	True	13	13	12.0
+sub70_seed2447	True	13	13	10.0
+sub70_seed2563	True	12	12	11.0
+sub70_seed2689	True	13	13	12.0
+sub70_seed2801	True	12	12	9.0
+sub70_seed2934	True	12	12	10.0
+sub70_seed3057	True	12	12	10.0
+sub70_seed3172	True	11	11	9.0
+sub70_seed3298	True	12	12	11.0
+sub70_seed3415	True	13	13	11.0
+sub70_seed3537	True	11	11	10.0
+sub70_seed3661	True	11	11	10.0
+sub70_seed3784	True	12	12	9.0
+sub70_seed3907	True	13	13	12.0
+sub70_seed4023	True	11	11	10.0
+sub70_seed4156	False	11	11	
+sub70_seed4278	True	11	11	10.0
+sub70_seed4391	True	13	13	10.0
+sub70_seed4517	True	13	13	11.0
+sub70_seed4638	True	13	13	12.0
+sub70_seed4762	True	11	11	10.0
+sub70_seed4889	False	10	10	
+sub70_seed5013	True	10	10	9.0
+sub70_seed5137	True	13	13	10.0
+sub70_seed5264	False	11	11	
+sub70_seed5389	True	10	10	9.0
+sub70_seed5512	False	11	11	
+sub70_seed5638	True	11	11	10.0
+sub70_seed5761	True	12	12	10.0
+sub70_seed5887	True	10	10	9.0
+sub70_seed6013	False	10	10	
+noise0_seed42	True	13	13	10.0
+noise0_seed123	True	13	13	12.0
+noise0_seed256	True	11	11	10.0
+noise0_seed389	True	12	12	11.0
+noise0_seed512	True	11	11	10.0
+noise0_seed637	True	10	10	9.0
+noise0_seed741	True	14	14	9.0
+noise0_seed853	True	11	11	10.0
+noise0_seed964	True	13	13	11.0
+noise0_seed1087	True	11	11	10.0
+noise0_seed1201	True	12	12	11.0
+noise0_seed1342	True	13	13	10.0
+noise0_seed1478	False	11	11	
+noise0_seed1593	True	12	12	10.0
+noise0_seed1717	True	10	10	9.0
+noise0_seed1834	True	11	11	10.0
+noise0_seed1956	True	12	12	10.0
+noise0_seed2073	False	12	12	
+noise0_seed2198	True	12	12	10.0
+noise0_seed2314	True	12	12	10.0
+noise0_seed2447	True	13	13	11.0
+noise0_seed2563	True	14	14	11.0
+noise0_seed2689	True	11	11	10.0
+noise0_seed2801	True	12	12	10.0
+noise0_seed2934	True	12	12	11.0
+noise0_seed3057	True	10	10	9.0
+noise0_seed3172	True	13	13	10.0
+noise0_seed3298	True	11	11	10.0
+noise0_seed3415	False	11	11	
+noise0_seed3537	True	12	12	11.0
+noise0_seed3661	True	11	11	10.0
+noise0_seed3784	True	12	12	9.0
+noise0_seed3907	True	11	11	10.0
+noise0_seed4023	True	10	10	9.0
+noise0_seed4156	True	12	12	11.0
+noise0_seed4278	False	12	12	
+noise0_seed4391	True	14	14	11.0
+noise0_seed4517	True	15	15	11.0
+noise0_seed4638	True	13	13	12.0
+noise0_seed4762	True	12	12	11.0
+noise0_seed4889	True	14	14	12.0
+noise0_seed5013	True	12	12	11.0
+noise0_seed5137	True	15	15	12.0
+noise0_seed5264	True	11	11	9.0
+noise0_seed5389	True	11	11	9.0
+noise0_seed5512	True	11	11	9.0
+noise0_seed5638	True	12	12	10.0
+noise0_seed5761	True	12	12	9.0
+noise0_seed5887	True	12	12	10.0
+noise0_seed6013	True	12	12	10.0
+noise2_seed42	False	15	15	
+noise2_seed123	False	15	15	
+noise2_seed256	False	14	14	
+noise2_seed389	False	15	15	
+noise2_seed512	False	14	14	
+noise2_seed637	False	15	15	
+noise2_seed741	False	14	14	
+noise2_seed853	False	15	15	
+noise2_seed964	False	15	15	
+noise2_seed1087	False	14	14	
+noise2_seed1201	False	15	15	
+noise2_seed1342	False	14	14	
+noise2_seed1478	False	15	15	
+noise2_seed1593	False	15	15	
+noise2_seed1717	False	14	14	
+noise2_seed1834	False	15	15	
+noise2_seed1956	False	14	14	
+noise2_seed2073	False	15	15	
+noise2_seed2198	False	15	15	
+noise2_seed2314	False	14	14	
+noise2_seed2447	False	15	15	
+noise2_seed2563	False	15	15	
+noise2_seed2689	False	15	15	
+noise2_seed2801	False	14	14	
+noise2_seed2934	False	14	14	
+noise2_seed3057	False	14	14	
+noise2_seed3172	False	14	14	
+noise2_seed3298	False	15	15	
+noise2_seed3415	False	14	14	
+noise2_seed3537	False	15	15	
+noise2_seed3661	False	15	15	
+noise2_seed3784	False	13	13	
+noise2_seed3907	False	14	14	
+noise2_seed4023	False	14	14	
+noise2_seed4156	False	15	15	
+noise2_seed4278	False	15	15	
+noise2_seed4391	False	14	14	
+noise2_seed4517	False	15	15	
+noise2_seed4638	False	15	15	
+noise2_seed4762	False	14	14	
+noise2_seed4889	False	15	15	
+noise2_seed5013	False	13	13	
+noise2_seed5137	False	15	15	
+noise2_seed5264	False	13	13	
+noise2_seed5389	False	15	15	
+noise2_seed5512	False	15	15	
+noise2_seed5638	False	13	13	
+noise2_seed5761	False	15	15	
+noise2_seed5887	False	14	14	
+noise2_seed6013	False	14	14	
+noise5_seed42	False	15	15	
+noise5_seed123	False	15	15	
+noise5_seed256	False	14	14	
+noise5_seed389	False	15	15	
+noise5_seed512	False	14	14	
+noise5_seed637	False	15	15	
+noise5_seed741	False	14	14	
+noise5_seed853	False	15	15	
+noise5_seed964	False	14	14	
+noise5_seed1087	False	15	15	
+noise5_seed1201	False	15	15	
+noise5_seed1342	False	15	15	
+noise5_seed1478	False	15	15	
+noise5_seed1593	False	15	15	
+noise5_seed1717	False	15	15	
+noise5_seed1834	False	15	15	
+noise5_seed1956	False	14	14	
+noise5_seed2073	False	15	15	
+noise5_seed2198	False	15	15	
+noise5_seed2314	False	14	14	
+noise5_seed2447	False	15	15	
+noise5_seed2563	False	15	15	
+noise5_seed2689	False	15	15	
+noise5_seed2801	False	15	15	
+noise5_seed2934	False	14	14	
+noise5_seed3057	False	14	14	
+noise5_seed3172	False	15	15	
+noise5_seed3298	False	15	15	
+noise5_seed3415	False	15	15	
+noise5_seed3537	False	15	15	
+noise5_seed3661	False	15	15	
+noise5_seed3784	False	14	14	
+noise5_seed3907	False	14	14	
+noise5_seed4023	False	15	15	
+noise5_seed4156	False	15	15	
+noise5_seed4278	False	15	15	
+noise5_seed4391	False	14	14	
+noise5_seed4517	False	15	15	
+noise5_seed4638	False	15	15	
+noise5_seed4762	False	14	14	
+noise5_seed4889	False	15	15	
+noise5_seed5013	False	14	14	
+noise5_seed5137	False	15	15	
+noise5_seed5264	False	15	15	
+noise5_seed5389	False	15	15	
+noise5_seed5512	False	15	15	
+noise5_seed5638	False	15	15	
+noise5_seed5761	False	15	15	
+noise5_seed5887	False	15	15	
+noise5_seed6013	False	14	14	
+k10_seed42	True	10	10	9.0
+k10_seed123	True	10	10	9.0
+k10_seed256	True	10	10	9.0
+k10_seed389	True	10	10	9.0
+k10_seed512	False	9	9	
+k10_seed637	False	10	10	
+k10_seed741	True	10	10	9.0
+k10_seed853	True	10	10	9.0
+k10_seed964	False	9	9	
+k10_seed1087	False	10	10	
+k10_seed1201	True	10	10	9.0
+k10_seed1342	False	10	10	
+k10_seed1478	False	10	10	
+k10_seed1593	False	10	10	
+k10_seed1717	False	10	10	
+k10_seed1834	False	10	10	
+k10_seed1956	False	9	9	
+k10_seed2073	True	10	10	8.0
+k10_seed2198	False	10	10	
+k10_seed2314	False	10	10	
+k10_seed2447	True	10	10	9.0
+k10_seed2563	False	10	10	
+k10_seed2689	False	10	10	
+k10_seed2801	True	10	10	9.0
+k10_seed2934	False	10	10	
+k10_seed3057	True	10	10	9.0
+k10_seed3172	False	10	10	
+k10_seed3298	False	10	10	
+k10_seed3415	True	10	10	9.0
+k10_seed3537	False	10	10	
+k10_seed3661	True	10	10	8.0
+k10_seed3784	True	10	10	9.0
+k10_seed3907	True	10	10	9.0
+k10_seed4023	False	10	10	
+k10_seed4156	True	10	10	9.0
+k10_seed4278	True	9	9	8.0
+k10_seed4391	True	10	10	9.0
+k10_seed4517	True	9	9	8.0
+k10_seed4638	True	10	10	9.0
+k10_seed4762	True	10	10	9.0
+k10_seed4889	False	10	10	
+k10_seed5013	True	10	10	9.0
+k10_seed5137	True	9	9	8.0
+k10_seed5264	False	10	10	
+k10_seed5389	True	10	10	9.0
+k10_seed5512	True	10	10	9.0
+k10_seed5638	True	9	9	8.0
+k10_seed5761	True	10	10	9.0
+k10_seed5887	False	9	9	
+k10_seed6013	True	10	10	9.0
+k12_seed42	True	12	12	10.0
+k12_seed123	True	12	12	11.0
+k12_seed256	True	11	11	10.0
+k12_seed389	True	11	11	10.0
+k12_seed512	False	10	10	
+k12_seed637	True	11	11	10.0
+k12_seed741	True	10	10	9.0
+k12_seed853	True	11	11	10.0
+k12_seed964	True	11	11	9.0
+k12_seed1087	True	12	12	11.0
+k12_seed1201	False	12	12	
+k12_seed1342	True	12	12	9.0
+k12_seed1478	True	11	11	10.0
+k12_seed1593	False	11	11	
+k12_seed1717	False	11	11	
+k12_seed1834	True	10	10	9.0
+k12_seed1956	True	11	11	10.0
+k12_seed2073	True	12	12	11.0
+k12_seed2198	True	10	10	9.0
+k12_seed2314	True	11	11	10.0
+k12_seed2447	True	12	12	11.0
+k12_seed2563	True	10	10	9.0
+k12_seed2689	True	11	11	10.0
+k12_seed2801	True	10	10	9.0
+k12_seed2934	False	10	10	
+k12_seed3057	False	10	10	
+k12_seed3172	True	10	10	9.0
+k12_seed3298	False	10	10	
+k12_seed3415	False	11	11	
+k12_seed3537	True	12	12	10.0
+k12_seed3661	True	12	12	9.0
+k12_seed3784	True	10	10	9.0
+k12_seed3907	False	10	10	
+k12_seed4023	True	11	11	10.0
+k12_seed4156	True	11	11	9.0
+k12_seed4278	True	10	10	9.0
+k12_seed4391	True	10	10	8.0
+k12_seed4517	True	11	11	10.0
+k12_seed4638	True	11	11	10.0
+k12_seed4762	False	11	11	
+k12_seed4889	True	12	12	10.0
+k12_seed5013	True	11	11	9.0
+k12_seed5137	False	11	11	
+k12_seed5264	True	11	11	10.0
+k12_seed5389	True	11	11	10.0
+k12_seed5512	True	10	10	9.0
+k12_seed5638	False	10	10	
+k12_seed5761	False	12	12	
+k12_seed5887	False	11	11	
+k12_seed6013	True	10	10	9.0
+k15_seed42	True	13	13	10.0
+k15_seed123	True	13	13	12.0
+k15_seed256	True	11	11	10.0
+k15_seed389	True	12	12	11.0
+k15_seed512	True	11	11	10.0
+k15_seed637	True	10	10	9.0
+k15_seed741	True	14	14	9.0
+k15_seed853	True	11	11	10.0
+k15_seed964	True	13	13	11.0
+k15_seed1087	True	11	11	10.0
+k15_seed1201	True	12	12	11.0
+k15_seed1342	True	13	13	10.0
+k15_seed1478	False	11	11	
+k15_seed1593	True	12	12	10.0
+k15_seed1717	True	10	10	9.0
+k15_seed1834	True	11	11	10.0
+k15_seed1956	True	12	12	10.0
+k15_seed2073	False	12	12	
+k15_seed2198	True	12	12	10.0
+k15_seed2314	True	12	12	10.0
+k15_seed2447	True	13	13	11.0
+k15_seed2563	True	14	14	11.0
+k15_seed2689	True	11	11	10.0
+k15_seed2801	True	12	12	10.0
+k15_seed2934	True	12	12	11.0
+k15_seed3057	True	10	10	9.0
+k15_seed3172	True	13	13	10.0
+k15_seed3298	True	11	11	10.0
+k15_seed3415	False	11	11	
+k15_seed3537	True	12	12	11.0
+k15_seed3661	True	11	11	10.0
+k15_seed3784	True	12	12	9.0
+k15_seed3907	True	11	11	10.0
+k15_seed4023	True	10	10	9.0
+k15_seed4156	True	12	12	11.0
+k15_seed4278	False	12	12	
+k15_seed4391	True	14	14	11.0
+k15_seed4517	True	15	15	11.0
+k15_seed4638	True	13	13	12.0
+k15_seed4762	True	12	12	11.0
+k15_seed4889	True	14	14	12.0
+k15_seed5013	True	12	12	11.0
+k15_seed5137	True	15	15	12.0
+k15_seed5264	True	11	11	9.0
+k15_seed5389	True	11	11	9.0
+k15_seed5512	True	11	11	9.0
+k15_seed5638	True	12	12	10.0
+k15_seed5761	True	12	12	9.0
+k15_seed5887	True	12	12	10.0
+k15_seed6013	True	12	12	10.0

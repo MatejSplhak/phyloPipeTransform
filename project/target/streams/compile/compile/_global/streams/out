@@ -1,0 +1,110 @@
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:3:19: object spark is not a member of package org.apache
+[error] import org.apache.spark.sql.{SparkSession, DataFrame}
+[error]                   ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:4:19: object spark is not a member of package org.apache
+[error] import org.apache.spark.sql.functions._
+[error]                   ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:5:8: not found: object breeze
+[error] import breeze.stats.distributions.{Binomial, Gaussian}
+[error]        ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:9:19: object spark is not a member of package org.apache
+[error] import org.apache.spark.sql.Row
+[error]                   ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:11:17: object traits is not a member of package pipeline
+[error] import pipeline.traits.UnifiedTool
+[error]                 ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:14:30: not found: type UnifiedTool
+[error] object PycloneViTool extends UnifiedTool[PycloneViConfig] {
+[error]                              ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:70:14: not found: type SparkSession
+[error]       spark: SparkSession,
+[error]              ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pycloneViConfig.scala:3:17: object traits is not a member of package pipeline
+[error] import pipeline.traits.ToolConfig
+[error]                 ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pycloneViConfig.scala:29:11: not found: type ToolConfig
+[error] ) extends ToolConfig
+[error]           ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:281:14: not found: type SparkSession
+[error]       spark: SparkSession,
+[error]              ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:361:54: not found: type DataFrame
+[error]     def calculateClusterStatsDisplay(df: DataFrame): DataFrame = {
+[error]                                                      ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:361:42: not found: type DataFrame
+[error]     def calculateClusterStatsDisplay(df: DataFrame): DataFrame = {
+[error]                                          ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:375:13: not found: type DataFrame
+[error]         df: DataFrame
+[error]             ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:440:31: not found: value breeze
+[error]       implicit val randBasis: breeze.stats.distributions.RandBasis =
+[error]                               ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:441:9: not found: value breeze
+[error]         breeze.stats.distributions.RandBasis.withSeed(0)
+[error]         ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:442:22: not found: value Gaussian
+[error]       val gaussian = Gaussian(0, 1)
+[error]                      ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:450:9: not found: type DataFrame
+[error]     ): (DataFrame, Boolean) = {
+[error]         ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:448:13: not found: type DataFrame
+[error]         df: DataFrame,
+[error]             ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:524:11: not found: value udf
+[error]           udf((cId: Int) => preMergeMapBroadcast.value.getOrElse(cId, cId))
+[error]           ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:681:24: not found: value udf
+[error]       val applyMerge = udf((clusterId: Int) => {
+[error]                        ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:713:43: not found: type DataFrame
+[error]     def computePosthocVaf(df: DataFrame): DataFrame = {
+[error]                                           ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:713:31: not found: type DataFrame
+[error]     def computePosthocVaf(df: DataFrame): DataFrame = {
+[error]                               ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:714:31: not found: value breeze
+[error]       implicit val randBasis: breeze.stats.distributions.RandBasis =
+[error]                               ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:715:9: not found: value breeze
+[error]         breeze.stats.distributions.RandBasis.withSeed(0)
+[error]         ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:717:27: not found: value udf
+[error]       val computeVafUDF = udf(
+[error]                           ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:734:29: not found: value Binomial
+[error]             val binomDist = Binomial(depth, rho)
+[error]                             ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:738:45: ambiguous implicit values:
+[error]  both object BigIntIsIntegral in object Numeric of type scala.math.Numeric.BigIntIsIntegral.type
+[error]  and object IntIsIntegral in object Numeric of type scala.math.Numeric.IntIsIntegral.type
+[error]  match expected type Numeric[B]
+[error]           val totalLik = likelihoods.values.sum * prior
+[error]                                             ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:740:47: value * is not a member of Nothing
+[error]             likelihoods.mapValues(lik => (lik * prior) / totalLik)
+[error]                                               ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:741:59: value * is not a member of Nothing
+[error]           val mHat = posteriors.map { case (m, post) => m * post }.sum
+[error]                                                           ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:741:68: could not find implicit value for parameter num: Numeric[(Nothing, Nothing)]
+[error]           val mHat = posteriors.map { case (m, post) => m * post }.sum
+[error]                                                                    ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:764:33: not found: type DataFrame
+[error]     def createMergeDfPyclone(): DataFrame = {
+[error]                                 ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:792:33: not found: value udf
+[error]       val transformMutationId = udf((mutId: String) => {
+[error]                                 ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:804:31: not found: type DataFrame
+[error]     def parseAnnotationVcf(): DataFrame = {
+[error]                               ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:913:10: value coalesce is not a member of Any
+[error] possible cause: maybe a semicolon is missing before `value coalesce'?
+[error]         .coalesce(1)
+[error]          ^
+[error] C:\Users\splhak\Desktop\phyloPipeTransform\project\pyclone-vi.scala:938:17: not found: value SparkSession
+[error]     val spark = SparkSession
+[error]                 ^
+[error] 35 errors found

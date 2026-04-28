@@ -1,0 +1,1350 @@
+[1m[95m[2026-Mar-18 14:51:09]('# Parsing the input arguments, checking the consistency of given files, and extracting required ', 'information\n')[0m[92m
+	normal: ('/mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_BS_GL.bam', 'Normal')
+	chromosomes: ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY']
+	samtools: samtools
+	bcftools: bcftools
+	snps: https://ftp.ncbi.nih.gov/snp/organisms/human_9606_b151_GRCh38p7/VCF/GATK/00-All.vcf.gz
+	reference: /mnt/data/projects/space.and.time.monika/helper_files/hg38.fa
+	j: 2
+	q: 0
+	Q: 11
+	E: False
+	mincov: 8
+	maxcov: 300
+	outputsnps: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps
+	verbose: False
+[0m[1m[95m[2026-Mar-18 14:51:10]# Inferring SNPs from the normal sample
+[0m[2K[96mProgress:[0m |----------------------------------------| [96m0.0% Complete[0m [96m[[2026-Mar-18 14:51:10]Caller-1 starts on Normal for chr1)][0m[2K[96mProgress:[0m |----------------------------------------| [96m0.0% Complete[0m [96m[[2026-Mar-18 14:51:10]Caller-2 starts on Normal for chr2)][0m[2K[96mProgress:[0m |█---------------------------------------| [96m4.2% Complete[0m [96m[[2026-Mar-18 15:00:09]Caller-1 ends on Normal for chr1)][0m[2K[96mProgress:[0m |█---------------------------------------| [96m4.2% Complete[0m [96m[[2026-Mar-18 15:00:09]Caller-1 starts on Normal for chr3)][0m[2K[96mProgress:[0m |███-------------------------------------| [96m8.3% Complete[0m [96m[[2026-Mar-18 15:00:09]Caller-2 ends on Normal for chr2)][0m[2K[96mProgress:[0m |███-------------------------------------| [96m8.3% Complete[0m [96m[[2026-Mar-18 15:00:09]Caller-2 starts on Normal for chr4)][0m[2K[96mProgress:[0m |█████-----------------------------------| [96m12.5% Complete[0m [96m[[2026-Mar-18 15:07:28]Caller-2 ends on Normal for chr4)][0m[2K[96mProgress:[0m |█████-----------------------------------| [96m12.5% Complete[0m [96m[[2026-Mar-18 15:07:28]Caller-2 starts on Normal for chr5)][0m[2K[96mProgress:[0m |██████----------------------------------| [96m16.7% Complete[0m [96m[[2026-Mar-18 15:07:52]Caller-1 ends on Normal for chr3)][0m[2K[96mProgress:[0m |██████----------------------------------| [96m16.7% Complete[0m [96m[[2026-Mar-18 15:07:52]Caller-1 starts on Normal for chr6)][0m[2K[96mProgress:[0m |████████--------------------------------| [96m20.8% Complete[0m [96m[[2026-Mar-18 15:14:40]Caller-2 ends on Normal for chr5)][0m[2K[96mProgress:[0m |████████--------------------------------| [96m20.8% Complete[0m [96m[[2026-Mar-18 15:14:40]Caller-2 starts on Normal for chr7)][0m[2K[96mProgress:[0m |██████████------------------------------| [96m25.0% Complete[0m [96m[[2026-Mar-18 15:14:57]Caller-1 ends on Normal for chr6)][0m[2K[96mProgress:[0m |██████████------------------------------| [96m25.0% Complete[0m [96m[[2026-Mar-18 15:14:57]Caller-1 starts on Normal for chr8)][0m[2K[96mProgress:[0m |███████████-----------------------------| [96m29.2% Complete[0m [96m[[2026-Mar-18 15:21:39]Caller-1 ends on Normal for chr8)][0m[2K[96mProgress:[0m |███████████-----------------------------| [96m29.2% Complete[0m [96m[[2026-Mar-18 15:21:39]Caller-1 starts on Normal for chr9)][0m[2K[96mProgress:[0m |█████████████---------------------------| [96m33.3% Complete[0m [96m[[2026-Mar-18 15:21:48]Caller-2 ends on Normal for chr7)][0m[2K[96mProgress:[0m |█████████████---------------------------| [96m33.3% Complete[0m [96m[[2026-Mar-18 15:21:48]Caller-2 starts on Normal for chr10)][0m[2K[96mProgress:[0m |███████████████-------------------------| [96m37.5% Complete[0m [96m[[2026-Mar-18 15:28:07]Caller-1 ends on Normal for chr9)][0m[2K[96mProgress:[0m |███████████████-------------------------| [96m37.5% Complete[0m [96m[[2026-Mar-18 15:28:07]Caller-1 starts on Normal for chr11)][0m[2K[96mProgress:[0m |████████████████------------------------| [96m41.7% Complete[0m [96m[[2026-Mar-18 15:28:21]Caller-2 ends on Normal for chr10)][0m[2K[96mProgress:[0m |████████████████------------------------| [96m41.7% Complete[0m [96m[[2026-Mar-18 15:28:21]Caller-2 starts on Normal for chr12)][0m[2K[96mProgress:[0m |██████████████████----------------------| [96m45.8% Complete[0m [96m[[2026-Mar-18 15:34:55]Caller-1 ends on Normal for chr11)][0m[2K[96mProgress:[0m |██████████████████----------------------| [96m45.8% Complete[0m [96m[[2026-Mar-18 15:34:55]Caller-1 starts on Normal for chr13)][0m[2K[96mProgress:[0m |████████████████████--------------------| [96m50.0% Complete[0m [96m[[2026-Mar-18 15:35:01]Caller-2 ends on Normal for chr12)][0m[2K[96mProgress:[0m |████████████████████--------------------| [96m50.0% Complete[0m [96m[[2026-Mar-18 15:35:01]Caller-2 starts on Normal for chr14)][0m[2K[96mProgress:[0m |█████████████████████-------------------| [96m54.2% Complete[0m [96m[[2026-Mar-18 15:40:31]Caller-1 ends on Normal for chr13)][0m[2K[96mProgress:[0m |█████████████████████-------------------| [96m54.2% Complete[0m [96m[[2026-Mar-18 15:40:31]Caller-1 starts on Normal for chr15)][0m[2K[96mProgress:[0m |███████████████████████-----------------| [96m58.3% Complete[0m [96m[[2026-Mar-18 15:40:41]Caller-2 ends on Normal for chr14)][0m[2K[96mProgress:[0m |███████████████████████-----------------| [96m58.3% Complete[0m [96m[[2026-Mar-18 15:40:41]Caller-2 starts on Normal for chr16)][0m[2K[96mProgress:[0m |█████████████████████████---------------| [96m62.5% Complete[0m [96m[[2026-Mar-18 15:46:01]Caller-1 ends on Normal for chr15)][0m[2K[96mProgress:[0m |█████████████████████████---------------| [96m62.5% Complete[0m [96m[[2026-Mar-18 15:46:01]Caller-1 starts on Normal for chr17)][0m[2K[96mProgress:[0m |██████████████████████████--------------| [96m66.7% Complete[0m [96m[[2026-Mar-18 15:46:32]Caller-2 ends on Normal for chr16)][0m[2K[96mProgress:[0m |██████████████████████████--------------| [96m66.7% Complete[0m [96m[[2026-Mar-18 15:46:32]Caller-2 starts on Normal for chr18)][0m[2K[96mProgress:[0m |████████████████████████████------------| [96m70.8% Complete[0m [96m[[2026-Mar-18 15:51:35]Caller-2 ends on Normal for chr18)][0m[2K[96mProgress:[0m |████████████████████████████------------| [96m70.8% Complete[0m [96m[[2026-Mar-18 15:51:35]Caller-2 starts on Normal for chr19)][0m[2K[96mProgress:[0m |██████████████████████████████----------| [96m75.0% Complete[0m [96m[[2026-Mar-18 15:51:49]Caller-1 ends on Normal for chr17)][0m[2K[96mProgress:[0m |██████████████████████████████----------| [96m75.0% Complete[0m [96m[[2026-Mar-18 15:51:49]Caller-1 starts on Normal for chr20)][0m[2K[96mProgress:[0m |███████████████████████████████---------| [96m79.2% Complete[0m [96m[[2026-Mar-18 15:56:53]Caller-1 ends on Normal for chr20)][0m[2K[96mProgress:[0m |███████████████████████████████---------| [96m79.2% Complete[0m [96m[[2026-Mar-18 15:56:53]Caller-1 starts on Normal for chr21)][0m[2K[96mProgress:[0m |█████████████████████████████████-------| [96m83.3% Complete[0m [96m[[2026-Mar-18 15:57:11]Caller-2 ends on Normal for chr19)][0m[2K[96mProgress:[0m |█████████████████████████████████-------| [96m83.3% Complete[0m [96m[[2026-Mar-18 15:57:11]Caller-2 starts on Normal for chr22)][0m[2K[96mProgress:[0m |███████████████████████████████████-----| [96m87.5% Complete[0m [96m[[2026-Mar-18 16:01:19]Caller-1 ends on Normal for chr21)][0m[2K[96mProgress:[0m |███████████████████████████████████-----| [96m87.5% Complete[0m [96m[[2026-Mar-18 16:01:19]Caller-1 starts on Normal for chrX)][0m[2K[96mProgress:[0m |████████████████████████████████████----| [96m91.7% Complete[0m [96m[[2026-Mar-18 16:01:52]Caller-2 ends on Normal for chr22)][0m[2K[96mProgress:[0m |████████████████████████████████████----| [96m91.7% Complete[0m [96m[[2026-Mar-18 16:01:52]Caller-2 starts on Normal for chrY)][0m[2K[96mProgress:[0m |██████████████████████████████████████--| [96m95.8% Complete[0m [96m[[2026-Mar-18 16:05:37]Caller-2 ends on Normal for chrY)][0m[2K[96mProgress:[0m |████████████████████████████████████████| [96m100.0% Complete[0m [96m[[2026-Mar-18 16:06:47]Caller-1 ends on Normal for chrX)][0m
+[1m[95m[2026-Mar-18 16:06:47]# Counting number of identified SNPs
+[0m[92m274864 SNPs have been identified in total
+[0m[1m[95m[2026-Mar-18 16:06:47]# SNP Calling is concluded
+[0m[92m## Called SNPs have been written per chromosome in:
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr1.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr10.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr11.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr12.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr13.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr14.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr15.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr16.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr17.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr18.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr19.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr2.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr20.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr21.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr22.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr3.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr4.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr5.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr6.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr7.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr8.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr9.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chrX.vcf.gz
+/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chrY.vcf.gz
+[0m[1m[95m[2026-Mar-18 16:06:47]# log notes
+[0m[92m
+	refpaneldir: /mnt/data/projects/COLO829
+	j: 2
+	chromosomes: ['Y', '10', '20', 'X', '11', '21', '16', '5', '8', '4', '14', '2', '13', '15', '3', '9', '18', '6', '1', '12', '7', '19', '22', '17']
+	snps: {'Y': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chrY.vcf.gz', '10': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr10.vcf.gz', '20': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr20.vcf.gz', 'X': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chrX.vcf.gz', '11': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr11.vcf.gz', '21': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr21.vcf.gz', '16': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr16.vcf.gz', '5': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr5.vcf.gz', '8': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr8.vcf.gz', '4': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr4.vcf.gz', '14': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr14.vcf.gz', '2': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr2.vcf.gz', '13': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr13.vcf.gz', '15': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr15.vcf.gz', '3': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr3.vcf.gz', '9': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr9.vcf.gz', '18': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr18.vcf.gz', '6': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr6.vcf.gz', '1': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr1.vcf.gz', '12': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr12.vcf.gz', '7': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr7.vcf.gz', '19': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr19.vcf.gz', '22': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr22.vcf.gz', '17': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr17.vcf.gz'}
+	refvers: hg38
+	chrnot: True
+	refgenome: /mnt/data/projects/space.and.time.monika/helper_files/hg38.fa
+	outdir: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/phase
+	shapeit: shapeit
+	picard: picard -Xmx8g
+	bcftools: bcftools
+	bgzip: bgzip
+[0m[93mSkipping chromosome Y (because it ends with X or Y)
+[0m[93mSkipping chromosome X (because it ends with X or Y)
+[0m[2K[96m[2026-Mar-18 16:07:45][0m
+[96mProgress:[0m |█---------------------------------------| [96m4.5% Complete[0m[2K[96m[2026-Mar-18 16:08:38][0m
+[96mProgress:[0m |███-------------------------------------| [96m9.1% Complete[0m[2K[96m[2026-Mar-18 16:09:18][0m
+[96mProgress:[0m |█████-----------------------------------| [96m13.6% Complete[0m[2K[96m[2026-Mar-18 16:09:36][0m
+[96mProgress:[0m |███████---------------------------------| [96m18.2% Complete[0m[2K[96m[2026-Mar-18 16:10:36][0m
+[96mProgress:[0m |█████████-------------------------------| [96m22.7% Complete[0m[2K[96m[2026-Mar-18 16:11:53][0m
+[96mProgress:[0m |██████████------------------------------| [96m27.3% Complete[0m[2K[96m[2026-Mar-18 16:12:38][0m
+[96mProgress:[0m |████████████----------------------------| [96m31.8% Complete[0m[2K[96m[2026-Mar-18 16:13:54][0m
+[96mProgress:[0m |██████████████--------------------------| [96m36.4% Complete[0m[2K[96m[2026-Mar-18 16:14:22][0m
+[96mProgress:[0m |████████████████------------------------| [96m40.9% Complete[0m[2K[96m[2026-Mar-18 16:15:42][0m
+[96mProgress:[0m |██████████████████----------------------| [96m45.5% Complete[0m[2K[96m[2026-Mar-18 16:16:53][0m
+[96mProgress:[0m |████████████████████--------------------| [96m50.0% Complete[0m[2K[96m[2026-Mar-18 16:16:57][0m
+[96mProgress:[0m |█████████████████████-------------------| [96m54.5% Complete[0m[2K[96m[2026-Mar-18 16:18:35][0m
+[96mProgress:[0m |███████████████████████-----------------| [96m59.1% Complete[0m[2K[96m[2026-Mar-18 16:19:25][0m
+[96mProgress:[0m |█████████████████████████---------------| [96m63.6% Complete[0m[2K[96m[2026-Mar-18 16:19:41][0m
+[96mProgress:[0m |███████████████████████████-------------| [96m68.2% Complete[0m[2K[96m[2026-Mar-18 16:21:37][0m
+[96mProgress:[0m |█████████████████████████████-----------| [96m72.7% Complete[0m[2K[96m[2026-Mar-18 16:22:33][0m
+[96mProgress:[0m |██████████████████████████████----------| [96m77.3% Complete[0m[2K[96m[2026-Mar-18 16:23:23][0m
+[96mProgress:[0m |████████████████████████████████--------| [96m81.8% Complete[0m[2K[96m[2026-Mar-18 16:24:23][0m
+[96mProgress:[0m |██████████████████████████████████------| [96m86.4% Complete[0m[2K[96m[2026-Mar-18 16:24:41][0m
+[96mProgress:[0m |████████████████████████████████████----| [96m90.9% Complete[0m[2K[96m[2026-Mar-18 16:25:04][0m
+[96mProgress:[0m |██████████████████████████████████████--| [96m95.5% Complete[0m[2K[96m[2026-Mar-18 16:25:52][0m
+[96mProgress:[0m |████████████████████████████████████████| [96m100.0% Complete[0m
+[1m[95m[2026-Mar-18 16:25:52]# Parsing the input arguments, checking the consistency of given files, and extracting required information
+[0m[92m
+	normal: ('/mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_BS_GL.bam', 'normal')
+	samples: {('/mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bam', 'CRUK0001_SU_T1-R3'), ('/mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R2.bam', 'CRUK0001_SU_T1-R2'), ('/mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R1.bam', 'CRUK0001_SU_T1-R1')}
+	chromosomes: ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY']
+	samtools: samtools
+	bcftools: bcftools
+	snps: {'chr1': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr1.vcf.gz', 'chr2': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr2.vcf.gz', 'chr3': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr3.vcf.gz', 'chr4': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr4.vcf.gz', 'chr5': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr5.vcf.gz', 'chr6': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr6.vcf.gz', 'chr7': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr7.vcf.gz', 'chr8': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr8.vcf.gz', 'chr9': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr9.vcf.gz', 'chr10': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr10.vcf.gz', 'chr11': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr11.vcf.gz', 'chr12': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr12.vcf.gz', 'chr13': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr13.vcf.gz', 'chr14': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr14.vcf.gz', 'chr15': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr15.vcf.gz', 'chr16': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr16.vcf.gz', 'chr17': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr17.vcf.gz', 'chr18': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr18.vcf.gz', 'chr19': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr19.vcf.gz', 'chr20': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr20.vcf.gz', 'chr21': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr21.vcf.gz', 'chr22': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chr22.vcf.gz', 'chrX': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chrX.vcf.gz', 'chrY': '/mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/snps/chrY.vcf.gz'}
+	reference: /mnt/data/projects/space.and.time.monika/helper_files/hg38.fa
+	j: 2
+	q: 0
+	Q: 11
+	qual: 11
+	E: False
+	gamma: 0.05
+	maxshift: 0.5
+	mincov: 0
+	maxcov: 1000
+	outputNormal: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/baf/normal.1bed
+	outputTumors: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/baf/tumor.1bed
+	outputSnps: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx
+	verbose: False
+[0m[1m[95m[2026-Mar-18 16:25:52]# Counting SNPs alleles from the matched-normal sample
+[0m[2K[96m[2026-Mar-18 16:29:35][0m
+[96mProgress:[0m |█---------------------------------------| [96m4.2% Complete[0m[2K[96m[2026-Mar-18 16:29:36][0m
+[96mProgress:[0m |███-------------------------------------| [96m8.3% Complete[0m[2K[96m[2026-Mar-18 16:33:16][0m
+[96mProgress:[0m |█████-----------------------------------| [96m12.5% Complete[0m[2K[96m[2026-Mar-18 16:33:18][0m
+[96mProgress:[0m |██████----------------------------------| [96m16.7% Complete[0m[2K[96m[2026-Mar-18 16:36:57][0m
+[96mProgress:[0m |████████--------------------------------| [96m20.8% Complete[0m[2K[96m[2026-Mar-18 16:36:59][0m
+[96mProgress:[0m |██████████------------------------------| [96m25.0% Complete[0m[2K[96m[2026-Mar-18 16:40:39][0m
+[96mProgress:[0m |███████████-----------------------------| [96m29.2% Complete[0m[2K[96m[2026-Mar-18 16:40:42][0m
+[96mProgress:[0m |█████████████---------------------------| [96m33.3% Complete[0m[2K[96m[2026-Mar-18 16:44:19][0m
+[96mProgress:[0m |███████████████-------------------------| [96m37.5% Complete[0m[2K[96m[2026-Mar-18 16:44:23][0m
+[96mProgress:[0m |████████████████------------------------| [96m41.7% Complete[0m[2K[96m[2026-Mar-18 16:48:01][0m
+[96mProgress:[0m |██████████████████----------------------| [96m45.8% Complete[0m[2K[96m[2026-Mar-18 16:48:04][0m
+[96mProgress:[0m |████████████████████--------------------| [96m50.0% Complete[0m[2K[96m[2026-Mar-18 16:51:42][0m
+[96mProgress:[0m |█████████████████████-------------------| [96m54.2% Complete[0m[2K[96m[2026-Mar-18 16:51:46][0m
+[96mProgress:[0m |███████████████████████-----------------| [96m58.3% Complete[0m[2K[96m[2026-Mar-18 16:55:23][0m
+[96mProgress:[0m |█████████████████████████---------------| [96m62.5% Complete[0m[2K[96m[2026-Mar-18 16:55:26][0m
+[96mProgress:[0m |██████████████████████████--------------| [96m66.7% Complete[0m[2K[96m[2026-Mar-18 16:59:05][0m
+[96mProgress:[0m |████████████████████████████------------| [96m70.8% Complete[0m[2K[96m[2026-Mar-18 16:59:08][0m
+[96mProgress:[0m |██████████████████████████████----------| [96m75.0% Complete[0m[2K[96m[2026-Mar-18 17:02:46][0m
+[96mProgress:[0m |███████████████████████████████---------| [96m79.2% Complete[0m[2K[96m[2026-Mar-18 17:02:47][0m
+[96mProgress:[0m |█████████████████████████████████-------| [96m83.3% Complete[0m[2K[96m[2026-Mar-18 17:06:26][0m
+[96mProgress:[0m |███████████████████████████████████-----| [96m87.5% Complete[0m[2K[96m[2026-Mar-18 17:06:27][0m
+[96mProgress:[0m |████████████████████████████████████----| [96m91.7% Complete[0m[2K[96m[2026-Mar-18 17:10:05][0m
+[96mProgress:[0m |██████████████████████████████████████--| [96m95.8% Complete[0m[2K[96m[2026-Mar-18 17:10:06][0m
+[96mProgress:[0m |████████████████████████████████████████| [96m100.0% Complete[0m
+[1m[95m[2026-Mar-18 17:10:07]# Selecting heterozygous SNPs
+[0m[1m[95m[2026-Mar-18 17:10:24]# Writing the list of selected SNPs, covered and heterozygous in the normal sample
+[0m[1m[95m[2026-Mar-18 17:10:24]# Writing the allele counts of the normal sample for selected SNPs
+[0m[1m[95m[2026-Mar-18 17:10:25]# Counting SNPs alleles from tumour samples
+[0m[2K[96m[2026-Mar-18 17:13:46][0m
+[96mProgress:[0m |----------------------------------------| [96m1.4% Complete[0m[2K[96m[2026-Mar-18 17:13:46][0m
+[96mProgress:[0m |█---------------------------------------| [96m2.8% Complete[0m[2K[96m[2026-Mar-18 17:16:55][0m
+[96mProgress:[0m |█---------------------------------------| [96m4.2% Complete[0m[2K[96m[2026-Mar-18 17:16:55][0m
+[96mProgress:[0m |██--------------------------------------| [96m5.6% Complete[0m[2K[96m[2026-Mar-18 17:20:06][0m
+[96mProgress:[0m |██--------------------------------------| [96m6.9% Complete[0m[2K[96m[2026-Mar-18 17:20:07][0m
+[96mProgress:[0m |███-------------------------------------| [96m8.3% Complete[0m[2K[96m[2026-Mar-18 17:23:15][0m
+[96mProgress:[0m |███-------------------------------------| [96m9.7% Complete[0m[2K[96m[2026-Mar-18 17:23:16][0m
+[96mProgress:[0m |████------------------------------------| [96m11.1% Complete[0m[2K[96m[2026-Mar-18 17:26:24][0m
+[96mProgress:[0m |█████-----------------------------------| [96m12.5% Complete[0m[2K[96m[2026-Mar-18 17:26:25][0m
+[96mProgress:[0m |█████-----------------------------------| [96m13.9% Complete[0m[2K[96m[2026-Mar-18 17:29:41][0m
+[96mProgress:[0m |██████----------------------------------| [96m15.3% Complete[0m[2K[96m[2026-Mar-18 17:29:41][0m
+[96mProgress:[0m |██████----------------------------------| [96m16.7% Complete[0m[2K[96m[2026-Mar-18 17:32:59][0m
+[96mProgress:[0m |███████---------------------------------| [96m18.1% Complete[0m[2K[96m[2026-Mar-18 17:33:02][0m
+[96mProgress:[0m |███████---------------------------------| [96m19.4% Complete[0m[2K[96m[2026-Mar-18 17:36:18][0m
+[96mProgress:[0m |████████--------------------------------| [96m20.8% Complete[0m[2K[96m[2026-Mar-18 17:36:19][0m
+[96mProgress:[0m |████████--------------------------------| [96m22.2% Complete[0m[2K[96m[2026-Mar-18 17:39:36][0m
+[96mProgress:[0m |█████████-------------------------------| [96m23.6% Complete[0m[2K[96m[2026-Mar-18 17:39:38][0m
+[96mProgress:[0m |██████████------------------------------| [96m25.0% Complete[0m[2K[96m[2026-Mar-18 17:42:49][0m
+[96mProgress:[0m |██████████------------------------------| [96m26.4% Complete[0m[2K[96m[2026-Mar-18 17:42:50][0m
+[96mProgress:[0m |███████████-----------------------------| [96m27.8% Complete[0m[2K[96m[2026-Mar-18 17:45:59][0m
+[96mProgress:[0m |███████████-----------------------------| [96m29.2% Complete[0m[2K[96m[2026-Mar-18 17:45:59][0m
+[96mProgress:[0m |████████████----------------------------| [96m30.6% Complete[0m[2K[96m[2026-Mar-18 17:49:07][0m
+[96mProgress:[0m |████████████----------------------------| [96m31.9% Complete[0m[2K[96m[2026-Mar-18 17:49:13][0m
+[96mProgress:[0m |█████████████---------------------------| [96m33.3% Complete[0m[2K[96m[2026-Mar-18 17:52:29][0m
+[96mProgress:[0m |█████████████---------------------------| [96m34.7% Complete[0m[2K[96m[2026-Mar-18 17:52:29][0m
+[96mProgress:[0m |██████████████--------------------------| [96m36.1% Complete[0m[2K[96m[2026-Mar-18 17:55:38][0m
+[96mProgress:[0m |███████████████-------------------------| [96m37.5% Complete[0m[2K[96m[2026-Mar-18 17:55:38][0m
+[96mProgress:[0m |███████████████-------------------------| [96m38.9% Complete[0m[2K[96m[2026-Mar-18 17:58:46][0m
+[96mProgress:[0m |████████████████------------------------| [96m40.3% Complete[0m[2K[96m[2026-Mar-18 17:58:46][0m
+[96mProgress:[0m |████████████████------------------------| [96m41.7% Complete[0m[2K[96m[2026-Mar-18 18:01:53][0m
+[96mProgress:[0m |█████████████████-----------------------| [96m43.1% Complete[0m[2K[96m[2026-Mar-18 18:01:54][0m
+[96mProgress:[0m |█████████████████-----------------------| [96m44.4% Complete[0m[2K[96m[2026-Mar-18 18:05:01][0m
+[96mProgress:[0m |██████████████████----------------------| [96m45.8% Complete[0m[2K[96m[2026-Mar-18 18:05:03][0m
+[96mProgress:[0m |██████████████████----------------------| [96m47.2% Complete[0m[2K[96m[2026-Mar-18 18:08:10][0m
+[96mProgress:[0m |███████████████████---------------------| [96m48.6% Complete[0m[2K[96m[2026-Mar-18 18:08:11][0m
+[96mProgress:[0m |████████████████████--------------------| [96m50.0% Complete[0m[2K[96m[2026-Mar-18 18:11:18][0m
+[96mProgress:[0m |████████████████████--------------------| [96m51.4% Complete[0m[2K[96m[2026-Mar-18 18:11:19][0m
+[96mProgress:[0m |█████████████████████-------------------| [96m52.8% Complete[0m[2K[96m[2026-Mar-18 18:14:26][0m
+[96mProgress:[0m |█████████████████████-------------------| [96m54.2% Complete[0m[2K[96m[2026-Mar-18 18:14:27][0m
+[96mProgress:[0m |██████████████████████------------------| [96m55.6% Complete[0m[2K[96m[2026-Mar-18 18:17:34][0m
+[96mProgress:[0m |██████████████████████------------------| [96m56.9% Complete[0m[2K[96m[2026-Mar-18 18:17:35][0m
+[96mProgress:[0m |███████████████████████-----------------| [96m58.3% Complete[0m[2K[96m[2026-Mar-18 18:20:43][0m
+[96mProgress:[0m |███████████████████████-----------------| [96m59.7% Complete[0m[2K[96m[2026-Mar-18 18:20:44][0m
+[96mProgress:[0m |████████████████████████----------------| [96m61.1% Complete[0m[2K[96m[2026-Mar-18 18:23:54][0m
+[96mProgress:[0m |█████████████████████████---------------| [96m62.5% Complete[0m[2K[96m[2026-Mar-18 18:23:55][0m
+[96mProgress:[0m |█████████████████████████---------------| [96m63.9% Complete[0m[2K[96m[2026-Mar-18 18:27:02][0m
+[96mProgress:[0m |██████████████████████████--------------| [96m65.3% Complete[0m[2K[96m[2026-Mar-18 18:27:03][0m
+[96mProgress:[0m |██████████████████████████--------------| [96m66.7% Complete[0m[2K[96m[2026-Mar-18 18:30:42][0m
+[96mProgress:[0m |███████████████████████████-------------| [96m68.1% Complete[0m[2K[96m[2026-Mar-18 18:30:42][0m
+[96mProgress:[0m |███████████████████████████-------------| [96m69.4% Complete[0m[2K[96m[2026-Mar-18 18:34:11][0m
+[96mProgress:[0m |████████████████████████████------------| [96m70.8% Complete[0m[2K[96m[2026-Mar-18 18:34:13][0m
+[96mProgress:[0m |████████████████████████████------------| [96m72.2% Complete[0m[2K[96m[2026-Mar-18 18:37:40][0m
+[96mProgress:[0m |█████████████████████████████-----------| [96m73.6% Complete[0m[2K[96m[2026-Mar-18 18:37:41][0m
+[96mProgress:[0m |██████████████████████████████----------| [96m75.0% Complete[0m[2K[96m[2026-Mar-18 18:41:07][0m
+[96mProgress:[0m |██████████████████████████████----------| [96m76.4% Complete[0m[2K[96m[2026-Mar-18 18:41:08][0m
+[96mProgress:[0m |███████████████████████████████---------| [96m77.8% Complete[0m[2K[96m[2026-Mar-18 18:44:34][0m
+[96mProgress:[0m |███████████████████████████████---------| [96m79.2% Complete[0m[2K[96m[2026-Mar-18 18:44:37][0m
+[96mProgress:[0m |████████████████████████████████--------| [96m80.6% Complete[0m[2K[96m[2026-Mar-18 18:48:00][0m
+[96mProgress:[0m |████████████████████████████████--------| [96m81.9% Complete[0m[2K[96m[2026-Mar-18 18:48:03][0m
+[96mProgress:[0m |█████████████████████████████████-------| [96m83.3% Complete[0m[2K[96m[2026-Mar-18 18:51:26][0m
+[96mProgress:[0m |█████████████████████████████████-------| [96m84.7% Complete[0m[2K[96m[2026-Mar-18 18:51:29][0m
+[96mProgress:[0m |██████████████████████████████████------| [96m86.1% Complete[0m[2K[96m[2026-Mar-18 18:54:53][0m
+[96mProgress:[0m |███████████████████████████████████-----| [96m87.5% Complete[0m[2K[96m[2026-Mar-18 18:54:56][0m
+[96mProgress:[0m |███████████████████████████████████-----| [96m88.9% Complete[0m[2K[96m[2026-Mar-18 18:58:20][0m
+[96mProgress:[0m |████████████████████████████████████----| [96m90.3% Complete[0m[2K[96m[2026-Mar-18 18:58:26][0m
+[96mProgress:[0m |████████████████████████████████████----| [96m91.7% Complete[0m[2K[96m[2026-Mar-18 19:01:46][0m
+[96mProgress:[0m |█████████████████████████████████████---| [96m93.1% Complete[0m[2K[96m[2026-Mar-18 19:01:53][0m
+[96mProgress:[0m |█████████████████████████████████████---| [96m94.4% Complete[0m[2K[96m[2026-Mar-18 19:05:14][0m
+[96mProgress:[0m |██████████████████████████████████████--| [96m95.8% Complete[0m[2K[96m[2026-Mar-18 19:05:23][0m
+[96mProgress:[0m |██████████████████████████████████████--| [96m97.2% Complete[0m[2K[96m[2026-Mar-18 19:08:39][0m
+[96mProgress:[0m |███████████████████████████████████████-| [96m98.6% Complete[0m[2K[96m[2026-Mar-18 19:08:54][0m
+[96mProgress:[0m |████████████████████████████████████████| [96m100.0% Complete[0m
+[1m[95m[2026-Mar-18 19:08:55]# Writing the allele counts of tumor samples for selected SNPs
+[0m[1m[95m[2026-Mar-18 19:08:56]# Parsing and checking input arguments
+[0m[92m
+	bams: ['/mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_BS_GL.bam', '/mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R1.bam', '/mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R2.bam', '/mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bam']
+	names: ['normal', 'CRUK0001_SU_T1-R1', 'CRUK0001_SU_T1-R2', 'CRUK0001_SU_T1-R3']
+	chromosomes: ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY']
+	samtools: samtools
+	mosdepth: mosdepth
+	tabix: tabix
+	j: 2
+	outdir: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/rdr
+	use_chr: True
+	refversion: hg38
+	baf_file: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/baf/tumor.1bed
+	readquality: 11
+[0m[1m[95m[2026-Mar-18 19:08:56]Sample normal -- Starting chromosome chr1
+[0m[1m[95m[2026-Mar-18 19:08:56]Sample normal -- Starting chromosome chr4
+[0m[1m[95m[2026-Mar-18 19:09:19]Sample normal -- Done chromosome chr4
+[0m[1m[95m[2026-Mar-18 19:09:19]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr4
+[0m[1m[95m[2026-Mar-18 19:09:40]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr4
+[0m[1m[95m[2026-Mar-18 19:09:40]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr4
+[0m[1m[95m[2026-Mar-18 19:09:50]Sample normal -- Done chromosome chr1
+[0m[1m[95m[2026-Mar-18 19:09:50]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr1
+[0m[1m[95m[2026-Mar-18 19:09:59]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr4
+[0m[1m[95m[2026-Mar-18 19:09:59]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr4
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:10:18]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr4
+[0m[1m[95m[2026-Mar-18 19:10:18]Sample normal -- Starting chromosome chr5
+[0m[1m[95m[2026-Mar-18 19:10:42]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr1
+[0m[1m[95m[2026-Mar-18 19:10:42]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr1
+[0m[1m[95m[2026-Mar-18 19:10:44]Sample normal -- Done chromosome chr5
+[0m[1m[95m[2026-Mar-18 19:10:44]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr5
+[0m[1m[95m[2026-Mar-18 19:11:09]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr5
+[0m[1m[95m[2026-Mar-18 19:11:09]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr5
+[0m[1m[95m[2026-Mar-18 19:11:29]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr1
+[0m[1m[95m[2026-Mar-18 19:11:29]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr1
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:11:32]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr5
+[0m[1m[95m[2026-Mar-18 19:11:32]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr5
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:11:53]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr5
+[0m[1m[95m[2026-Mar-18 19:11:53]Sample normal -- Starting chromosome chr6
+[0m[1m[95m[2026-Mar-18 19:12:16]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr1
+[0m[1m[95m[2026-Mar-18 19:12:16]Sample normal -- Starting chromosome chr2
+[0m[1m[95m[2026-Mar-18 19:12:18]Sample normal -- Done chromosome chr6
+[0m[1m[95m[2026-Mar-18 19:12:18]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr6
+[0m[1m[95m[2026-Mar-18 19:12:43]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr6
+[0m[1m[95m[2026-Mar-18 19:12:43]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr6
+[0m[1m[95m[2026-Mar-18 19:12:59]Sample normal -- Done chromosome chr2
+[0m[1m[95m[2026-Mar-18 19:12:59]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr2
+[0m[1m[95m[2026-Mar-18 19:13:06]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr6
+[0m[1m[95m[2026-Mar-18 19:13:06]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr6
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:13:27]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr6
+[0m[1m[95m[2026-Mar-18 19:13:27]Sample normal -- Starting chromosome chr7
+[0m[1m[95m[2026-Mar-18 19:13:39]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr2
+[0m[1m[95m[2026-Mar-18 19:13:39]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr2
+[0m[1m[95m[2026-Mar-18 19:13:55]Sample normal -- Done chromosome chr7
+[0m[1m[95m[2026-Mar-18 19:13:55]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr7
+[0m[1m[95m[2026-Mar-18 19:14:16]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr2
+[0m[1m[95m[2026-Mar-18 19:14:16]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr2
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:14:27]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr7
+[0m[1m[95m[2026-Mar-18 19:14:27]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr7
+[0m[1m[95m[2026-Mar-18 19:14:51]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr2
+[0m[1m[95m[2026-Mar-18 19:14:51]Sample normal -- Starting chromosome chr3
+[0m[1m[95m[2026-Mar-18 19:14:56]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr7
+[0m[1m[95m[2026-Mar-18 19:14:56]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr7
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:15:20]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr7
+[0m[1m[95m[2026-Mar-18 19:15:20]Sample normal -- Starting chromosome chr8
+[0m[1m[95m[2026-Mar-18 19:15:24]Sample normal -- Done chromosome chr3
+[0m[1m[95m[2026-Mar-18 19:15:24]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr3
+[0m[1m[95m[2026-Mar-18 19:15:40]Sample normal -- Done chromosome chr8
+[0m[1m[95m[2026-Mar-18 19:15:40]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr8
+[0m[1m[95m[2026-Mar-18 19:15:54]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr3
+[0m[1m[95m[2026-Mar-18 19:15:54]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr3
+[0m[1m[95m[2026-Mar-18 19:15:59]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr8
+[0m[1m[95m[2026-Mar-18 19:15:59]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr8
+[0m[1m[95m[2026-Mar-18 19:16:16]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr8
+[0m[1m[95m[2026-Mar-18 19:16:16]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr8
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:16:22]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr3
+[0m[1m[95m[2026-Mar-18 19:16:22]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr3
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:16:32]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr8
+[0m[1m[95m[2026-Mar-18 19:16:32]Sample normal -- Starting chromosome chr9
+[0m[1m[95m[2026-Mar-18 19:16:48]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr3
+[0m[1m[95m[2026-Mar-18 19:16:48]Sample normal -- Starting chromosome chr10
+[0m[1m[95m[2026-Mar-18 19:16:57]Sample normal -- Done chromosome chr9
+[0m[1m[95m[2026-Mar-18 19:16:57]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr9
+[0m[1m[95m[2026-Mar-18 19:17:12]Sample normal -- Done chromosome chr10
+[0m[1m[95m[2026-Mar-18 19:17:12]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr10
+[0m[1m[95m[2026-Mar-18 19:17:18]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr9
+[0m[1m[95m[2026-Mar-18 19:17:18]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr9
+[0m[1m[95m[2026-Mar-18 19:17:33]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr10
+[0m[1m[95m[2026-Mar-18 19:17:33]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr10
+[0m[1m[95m[2026-Mar-18 19:17:38]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr9
+[0m[1m[95m[2026-Mar-18 19:17:38]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr9
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:17:53]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr10
+[0m[1m[95m[2026-Mar-18 19:17:53]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr10
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:17:57]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr9
+[0m[1m[95m[2026-Mar-18 19:17:57]Sample normal -- Starting chromosome chr13
+[0m[1m[95m[2026-Mar-18 19:18:08]Sample normal -- Done chromosome chr13
+[0m[1m[95m[2026-Mar-18 19:18:08]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr13
+[0m[1m[95m[2026-Mar-18 19:18:11]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr10
+[0m[1m[95m[2026-Mar-18 19:18:11]Sample normal -- Starting chromosome chr11
+[0m[1m[95m[2026-Mar-18 19:18:17]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr13
+[0m[1m[95m[2026-Mar-18 19:18:17]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr13
+[0m[1m[95m[2026-Mar-18 19:18:26]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr13
+[0m[1m[95m[2026-Mar-18 19:18:26]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr13
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:18:35]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr13
+[0m[1m[95m[2026-Mar-18 19:18:35]Sample normal -- Starting chromosome chr14
+[0m[1m[95m[2026-Mar-18 19:18:45]Sample normal -- Done chromosome chr11
+[0m[1m[95m[2026-Mar-18 19:18:45]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr11
+[0m[1m[95m[2026-Mar-18 19:18:53]Sample normal -- Done chromosome chr14
+[0m[1m[95m[2026-Mar-18 19:18:53]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr14
+[0m[1m[95m[2026-Mar-18 19:19:09]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr14
+[0m[1m[95m[2026-Mar-18 19:19:09]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr14
+[0m[1m[95m[2026-Mar-18 19:19:16]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr11
+[0m[1m[95m[2026-Mar-18 19:19:16]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr11
+[0m[1m[95m[2026-Mar-18 19:19:25]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr14
+[0m[1m[95m[2026-Mar-18 19:19:25]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr14
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:19:39]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr14
+[0m[1m[95m[2026-Mar-18 19:19:39]Sample normal -- Starting chromosome chr15
+[0m[1m[95m[2026-Mar-18 19:19:44]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr11
+[0m[1m[95m[2026-Mar-18 19:19:44]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr11
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:19:59]Sample normal -- Done chromosome chr15
+[0m[1m[95m[2026-Mar-18 19:19:59]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr15
+[0m[1m[95m[2026-Mar-18 19:20:12]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr11
+[0m[1m[95m[2026-Mar-18 19:20:12]Sample normal -- Starting chromosome chr12
+[0m[1m[95m[2026-Mar-18 19:20:15]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr15
+[0m[1m[95m[2026-Mar-18 19:20:15]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr15
+[0m[1m[95m[2026-Mar-18 19:20:31]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr15
+[0m[1m[95m[2026-Mar-18 19:20:31]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr15
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:20:42]Sample normal -- Done chromosome chr12
+[0m[1m[95m[2026-Mar-18 19:20:42]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr12
+[0m[1m[95m[2026-Mar-18 19:20:47]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr15
+[0m[1m[95m[2026-Mar-18 19:20:47]Sample normal -- Starting chromosome chr16
+[0m[1m[95m[2026-Mar-18 19:21:10]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr12
+[0m[1m[95m[2026-Mar-18 19:21:10]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr12
+[0m[1m[95m[2026-Mar-18 19:21:11]Sample normal -- Done chromosome chr16
+[0m[1m[95m[2026-Mar-18 19:21:11]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr16
+[0m[1m[95m[2026-Mar-18 19:21:32]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr16
+[0m[1m[95m[2026-Mar-18 19:21:32]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr16
+[0m[1m[95m[2026-Mar-18 19:21:36]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr12
+[0m[1m[95m[2026-Mar-18 19:21:36]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr12
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:21:53]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr16
+[0m[1m[95m[2026-Mar-18 19:21:53]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr16
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:22:01]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr12
+[0m[1m[95m[2026-Mar-18 19:22:01]Sample normal -- Starting chromosome chr19
+[0m[1m[95m[2026-Mar-18 19:22:12]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr16
+[0m[1m[95m[2026-Mar-18 19:22:12]Sample normal -- Starting chromosome chr17
+[0m[1m[95m[2026-Mar-18 19:22:35]Sample normal -- Done chromosome chr19
+[0m[1m[95m[2026-Mar-18 19:22:35]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr19
+[0m[1m[95m[2026-Mar-18 19:22:42]Sample normal -- Done chromosome chr17
+[0m[1m[95m[2026-Mar-18 19:22:42]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr17
+[0m[1m[95m[2026-Mar-18 19:23:11]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr19
+[0m[1m[95m[2026-Mar-18 19:23:11]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr19
+[0m[1m[95m[2026-Mar-18 19:23:13]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr17
+[0m[1m[95m[2026-Mar-18 19:23:13]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr17
+[0m[1m[95m[2026-Mar-18 19:23:40]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr17
+[0m[1m[95m[2026-Mar-18 19:23:40]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr17
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:23:42]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr19
+[0m[1m[95m[2026-Mar-18 19:23:42]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr19
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:24:06]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr17
+[0m[1m[95m[2026-Mar-18 19:24:06]Sample normal -- Starting chromosome chr18
+[0m[1m[95m[2026-Mar-18 19:24:12]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr19
+[0m[1m[95m[2026-Mar-18 19:24:12]Sample normal -- Starting chromosome chr20
+[0m[1m[95m[2026-Mar-18 19:24:16]Sample normal -- Done chromosome chr18
+[0m[1m[95m[2026-Mar-18 19:24:16]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr18
+[0m[1m[95m[2026-Mar-18 19:24:25]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr18
+[0m[1m[95m[2026-Mar-18 19:24:25]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr18
+[0m[1m[95m[2026-Mar-18 19:24:27]Sample normal -- Done chromosome chr20
+[0m[1m[95m[2026-Mar-18 19:24:27]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr20
+[0m[1m[95m[2026-Mar-18 19:24:33]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr18
+[0m[1m[95m[2026-Mar-18 19:24:33]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr18
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:24:41]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr18
+[0m[1m[95m[2026-Mar-18 19:24:41]Sample normal -- Starting chromosome chr22
+[0m[1m[95m[2026-Mar-18 19:24:45]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr20
+[0m[1m[95m[2026-Mar-18 19:24:45]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr20
+[0m[1m[95m[2026-Mar-18 19:24:54]Sample normal -- Done chromosome chr22
+[0m[1m[95m[2026-Mar-18 19:24:54]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr22
+[0m[1m[95m[2026-Mar-18 19:24:59]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr20
+[0m[1m[95m[2026-Mar-18 19:24:59]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr20
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:25:06]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr22
+[0m[1m[95m[2026-Mar-18 19:25:06]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr22
+[0m[1m[95m[2026-Mar-18 19:25:13]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr20
+[0m[1m[95m[2026-Mar-18 19:25:13]Sample normal -- Starting chromosome chr21
+[0m[1m[95m[2026-Mar-18 19:25:18]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr22
+[0m[1m[95m[2026-Mar-18 19:25:18]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr22
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:25:19]Sample normal -- Done chromosome chr21
+[0m[1m[95m[2026-Mar-18 19:25:19]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chr21
+[0m[1m[95m[2026-Mar-18 19:25:24]Sample CRUK0001_SU_T1-R1 -- Done chromosome chr21
+[0m[1m[95m[2026-Mar-18 19:25:24]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chr21
+[0m[1m[95m[2026-Mar-18 19:25:29]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr22
+[0m[1m[95m[2026-Mar-18 19:25:29]Sample normal -- Starting chromosome chrX
+[0m[1m[95m[2026-Mar-18 19:25:30]Sample CRUK0001_SU_T1-R2 -- Done chromosome chr21
+[0m[1m[95m[2026-Mar-18 19:25:30]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chr21
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:25:35]Sample CRUK0001_SU_T1-R3 -- Done chromosome chr21
+[0m[1m[95m[2026-Mar-18 19:25:41]Sample normal -- Done chromosome chrX
+[0m[1m[95m[2026-Mar-18 19:25:41]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chrX
+[0m[1m[95m[2026-Mar-18 19:25:53]Sample CRUK0001_SU_T1-R1 -- Done chromosome chrX
+[0m[1m[95m[2026-Mar-18 19:25:53]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chrX
+[0m[1m[95m[2026-Mar-18 19:26:03]Sample CRUK0001_SU_T1-R2 -- Done chromosome chrX
+[0m[1m[95m[2026-Mar-18 19:26:03]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chrX
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:26:12]Sample CRUK0001_SU_T1-R3 -- Done chromosome chrX
+[0m[1m[95m[2026-Mar-18 19:26:12]Sample normal -- Starting chromosome chrY
+[0m[1m[95m[2026-Mar-18 19:26:13]Sample normal -- Done chromosome chrY
+[0m[1m[95m[2026-Mar-18 19:26:13]Sample CRUK0001_SU_T1-R1 -- Starting chromosome chrY
+[0m[1m[95m[2026-Mar-18 19:26:14]Sample CRUK0001_SU_T1-R1 -- Done chromosome chrY
+[0m[1m[95m[2026-Mar-18 19:26:14]Sample CRUK0001_SU_T1-R2 -- Starting chromosome chrY
+[0m[1m[95m[2026-Mar-18 19:26:15]Sample CRUK0001_SU_T1-R2 -- Done chromosome chrY
+[0m[1m[95m[2026-Mar-18 19:26:15]Sample CRUK0001_SU_T1-R3 -- Starting chromosome chrY
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:26:15]Sample CRUK0001_SU_T1-R3 -- Done chromosome chrY
+[0m[1m[95m[2026-Mar-18 19:26:15]Starting mosdepth on sample normal with 1 threads
+[0m[1m[95m[2026-Mar-18 19:26:15]Starting mosdepth on sample CRUK0001_SU_T1-R1 with 1 threads
+[0m[1m[95m[2026-Mar-18 19:30:41]Done mosdepth on sample CRUK0001_SU_T1-R1
+[0m[1m[95m[2026-Mar-18 19:30:41]Starting mosdepth on sample CRUK0001_SU_T1-R2 with 1 threads
+[0m[1m[95m[2026-Mar-18 19:30:56]Done mosdepth on sample normal
+[0m[1m[95m[2026-Mar-18 19:30:56]Starting mosdepth on sample CRUK0001_SU_T1-R3 with 1 threads
+[0m[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+[1m[95m[2026-Mar-18 19:34:46]Done mosdepth on sample CRUK0001_SU_T1-R2
+[0m[1m[95m[2026-Mar-18 19:35:12]Done mosdepth on sample CRUK0001_SU_T1-R3
+[0m[92mLoading chromosome chr4
+[0m[92mReading SNPs file for chromosome chr4
+[0m[92mLoading chromosome chr1
+[0m[92mReading SNPs file for chromosome chr1
+[0m[92mLoading counts for chromosome chr4
+[0m[92mLoading counts for chromosome chr1
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr4
+[0m[92mLoading chromosome chr5
+[0m[92mReading SNPs file for chromosome chr5
+[0m[92mLoading counts for chromosome chr5
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr5
+[0m[92mLoading chromosome chr6
+[0m[92mReading SNPs file for chromosome chr6
+[0m[92mLoading counts for chromosome chr6
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr1
+[0m[92mLoading chromosome chr2
+[0m[92mReading SNPs file for chromosome chr2
+[0m[92mLoading counts for chromosome chr2
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr6
+[0m[92mLoading chromosome chr7
+[0m[92mReading SNPs file for chromosome chr7
+[0m[92mLoading counts for chromosome chr7
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr2
+[0m[92mLoading chromosome chr3
+[0m[92mReading SNPs file for chromosome chr3
+[0m[92mLoading counts for chromosome chr3
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr7
+[0m[92mLoading chromosome chr8
+[0m[92mReading SNPs file for chromosome chr8
+[0m[92mLoading counts for chromosome chr8
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr8
+[0m[92mLoading chromosome chr9
+[0m[92mReading SNPs file for chromosome chr9
+[0m[92mLoading counts for chromosome chr9
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr3
+[0m[92mLoading chromosome chr10
+[0m[92mReading SNPs file for chromosome chr10
+[0m[92mLoading counts for chromosome chr10
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr9
+[0m[92mLoading chromosome chr13
+[0m[92mReading SNPs file for chromosome chr13
+[0m[92mLoading counts for chromosome chr13
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr10
+[0m[92mLoading chromosome chr11
+[0m[92mReading SNPs file for chromosome chr11
+[0m[92mLoading counts for chromosome chr11
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr13
+[0m[92mLoading chromosome chr14
+[0m[92mReading SNPs file for chromosome chr14
+[0m[92mLoading counts for chromosome chr14
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr14
+[0m[92mLoading chromosome chr15
+[0m[92mReading SNPs file for chromosome chr15
+[0m[92mLoading counts for chromosome chr15
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr11
+[0m[92mLoading chromosome chr12
+[0m[92mReading SNPs file for chromosome chr12
+[0m[92mLoading counts for chromosome chr12
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr15
+[0m[92mLoading chromosome chr16
+[0m[92mReading SNPs file for chromosome chr16
+[0m[92mLoading counts for chromosome chr16
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr12
+[0m[92mLoading chromosome chr19
+[0m[92mReading SNPs file for chromosome chr19
+[0m[92mLoading counts for chromosome chr19
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr16
+[0m[92mLoading chromosome chr17
+[0m[92mReading SNPs file for chromosome chr17
+[0m[92mLoading counts for chromosome chr17
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr17
+[0m[92mLoading chromosome chr18
+[0m[92mReading SNPs file for chromosome chr18
+[0m[92mLoading counts for chromosome chr18
+[0m[92mDone chromosome chr19
+[0m[92mLoading chromosome chr20
+[0m[92mReading SNPs file for chromosome chr20
+[0m[92mLoading counts for chromosome chr20
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr18
+[0m[92mLoading chromosome chr22
+[0m[92mReading SNPs file for chromosome chr22
+[0m[92mLoading counts for chromosome chr22
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr20
+[0m[92mLoading chromosome chr21
+[0m[92mReading SNPs file for chromosome chr21
+[0m[92mLoading counts for chromosome chr21
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chr22
+[0m[92mLoading chromosome chrX
+[0m[92mReading SNPs file for chromosome chrX
+[0m[92mRunning on sex chromosome -- ignoring SNPs and min SNP reads
+[0m[92mDone chromosome chr21
+[0m[92mLoading counts for chromosome chrX
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chrX
+[0m[92mLoading chromosome chrY
+[0m[92mReading SNPs file for chromosome chrY
+[0m[92mRunning on sex chromosome -- ignoring SNPs and min SNP reads
+[0m[92mLoading counts for chromosome chrY
+[0m[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[W::tbx_parse1] Coordinate <= 0 detected. Did you forget to use the -0 option?
+[92mDone chromosome chrY
+[0m[1m[95m[2026-Mar-18 19:50:15]# Array forming completed successfully, removing intermediate count files. 
+[0m[1m[95m[2026-Mar-18 19:50:15]# Counting total number of reads for normal and tumor samples
+[0m[2K[96mProgress:[0m |----------------------------------------| [96m0.0% Complete[0m [96m[[2026-Mar-18 19:50:15]TotalCounter-15 starts on normal for chr1][0m[2K[96mProgress:[0m |----------------------------------------| [96m0.0% Complete[0m [96m[[2026-Mar-18 19:50:15]TotalCounter-16 starts on normal for chr2][0m[2K[96mProgress:[0m |----------------------------------------| [96m1.0% Complete[0m [96m[[2026-Mar-18 19:50:31]TotalCounter-16 ends on normal for chr2][0m[2K[96mProgress:[0m |----------------------------------------| [96m1.0% Complete[0m [96m[[2026-Mar-18 19:50:31]TotalCounter-16 starts on normal for chr3][0m[2K[96mProgress:[0m |----------------------------------------| [96m2.1% Complete[0m [96m[[2026-Mar-18 19:50:36]TotalCounter-15 ends on normal for chr1][0m[2K[96mProgress:[0m |----------------------------------------| [96m2.1% Complete[0m [96m[[2026-Mar-18 19:50:36]TotalCounter-15 starts on normal for chr4][0m[2K[96mProgress:[0m |█---------------------------------------| [96m3.1% Complete[0m [96m[[2026-Mar-18 19:50:44]TotalCounter-16 ends on normal for chr3][0m[2K[96mProgress:[0m |█---------------------------------------| [96m3.1% Complete[0m [96m[[2026-Mar-18 19:50:44]TotalCounter-16 starts on normal for chr5][0m[2K[96mProgress:[0m |█---------------------------------------| [96m4.2% Complete[0m [96m[[2026-Mar-18 19:50:45]TotalCounter-15 ends on normal for chr4][0m[2K[96mProgress:[0m |█---------------------------------------| [96m4.2% Complete[0m [96m[[2026-Mar-18 19:50:45]TotalCounter-15 starts on normal for chr6][0m[2K[96mProgress:[0m |██--------------------------------------| [96m5.2% Complete[0m [96m[[2026-Mar-18 19:50:54]TotalCounter-16 ends on normal for chr5][0m[2K[96mProgress:[0m |██--------------------------------------| [96m5.2% Complete[0m [96m[[2026-Mar-18 19:50:54]TotalCounter-16 starts on normal for chr7][0m[2K[96mProgress:[0m |██--------------------------------------| [96m6.2% Complete[0m [96m[[2026-Mar-18 19:50:55]TotalCounter-15 ends on normal for chr6][0m[2K[96mProgress:[0m |██--------------------------------------| [96m6.2% Complete[0m [96m[[2026-Mar-18 19:50:55]TotalCounter-15 starts on normal for chr8][0m[2K[96mProgress:[0m |██--------------------------------------| [96m7.3% Complete[0m [96m[[2026-Mar-18 19:51:03]TotalCounter-15 ends on normal for chr8][0m[2K[96mProgress:[0m |██--------------------------------------| [96m7.3% Complete[0m [96m[[2026-Mar-18 19:51:03]TotalCounter-15 starts on normal for chr9][0m[2K[96mProgress:[0m |███-------------------------------------| [96m8.3% Complete[0m [96m[[2026-Mar-18 19:51:05]TotalCounter-16 ends on normal for chr7][0m[2K[96mProgress:[0m |███-------------------------------------| [96m8.3% Complete[0m [96m[[2026-Mar-18 19:51:05]TotalCounter-16 starts on normal for chr10][0m[2K[96mProgress:[0m |███-------------------------------------| [96m9.4% Complete[0m [96m[[2026-Mar-18 19:51:12]TotalCounter-15 ends on normal for chr9][0m[2K[96mProgress:[0m |███-------------------------------------| [96m9.4% Complete[0m [96m[[2026-Mar-18 19:51:12]TotalCounter-15 starts on normal for chr11][0m[2K[96mProgress:[0m |████------------------------------------| [96m10.4% Complete[0m [96m[[2026-Mar-18 19:51:14]TotalCounter-16 ends on normal for chr10][0m[2K[96mProgress:[0m |████------------------------------------| [96m10.4% Complete[0m [96m[[2026-Mar-18 19:51:14]TotalCounter-16 starts on normal for chr12][0m[2K[96mProgress:[0m |████------------------------------------| [96m11.5% Complete[0m [96m[[2026-Mar-18 19:51:25]TotalCounter-15 ends on normal for chr11][0m[2K[96mProgress:[0m |████------------------------------------| [96m11.5% Complete[0m [96m[[2026-Mar-18 19:51:25]TotalCounter-15 starts on normal for chr13][0m[2K[96mProgress:[0m |█████-----------------------------------| [96m12.5% Complete[0m [96m[[2026-Mar-18 19:51:26]TotalCounter-16 ends on normal for chr12][0m[2K[96mProgress:[0m |█████-----------------------------------| [96m12.5% Complete[0m [96m[[2026-Mar-18 19:51:26]TotalCounter-16 starts on normal for chr14][0m[2K[96mProgress:[0m |█████-----------------------------------| [96m13.5% Complete[0m [96m[[2026-Mar-18 19:51:29]TotalCounter-15 ends on normal for chr13][0m[2K[96mProgress:[0m |█████-----------------------------------| [96m13.5% Complete[0m [96m[[2026-Mar-18 19:51:29]TotalCounter-15 starts on normal for chr15][0m[2K[96mProgress:[0m |█████-----------------------------------| [96m14.6% Complete[0m [96m[[2026-Mar-18 19:51:33]TotalCounter-16 ends on normal for chr14][0m[2K[96mProgress:[0m |█████-----------------------------------| [96m14.6% Complete[0m [96m[[2026-Mar-18 19:51:33]TotalCounter-16 starts on normal for chr16][0m[2K[96mProgress:[0m |██████----------------------------------| [96m15.6% Complete[0m [96m[[2026-Mar-18 19:51:37]TotalCounter-15 ends on normal for chr15][0m[2K[96mProgress:[0m |██████----------------------------------| [96m15.6% Complete[0m [96m[[2026-Mar-18 19:51:37]TotalCounter-15 starts on normal for chr17][0m[2K[96mProgress:[0m |██████----------------------------------| [96m16.7% Complete[0m [96m[[2026-Mar-18 19:51:42]TotalCounter-16 ends on normal for chr16][0m[2K[96mProgress:[0m |██████----------------------------------| [96m16.7% Complete[0m [96m[[2026-Mar-18 19:51:42]TotalCounter-16 starts on normal for chr18][0m[2K[96mProgress:[0m |███████---------------------------------| [96m17.7% Complete[0m [96m[[2026-Mar-18 19:51:46]TotalCounter-16 ends on normal for chr18][0m[2K[96mProgress:[0m |███████---------------------------------| [96m17.7% Complete[0m [96m[[2026-Mar-18 19:51:46]TotalCounter-16 starts on normal for chr19][0m[2K[96mProgress:[0m |███████---------------------------------| [96m18.8% Complete[0m [96m[[2026-Mar-18 19:51:49]TotalCounter-15 ends on normal for chr17][0m[2K[96mProgress:[0m |███████---------------------------------| [96m18.8% Complete[0m [96m[[2026-Mar-18 19:51:49]TotalCounter-15 starts on normal for chr20][0m[2K[96mProgress:[0m |███████---------------------------------| [96m19.8% Complete[0m [96m[[2026-Mar-18 19:51:55]TotalCounter-15 ends on normal for chr20][0m[2K[96mProgress:[0m |███████---------------------------------| [96m19.8% Complete[0m [96m[[2026-Mar-18 19:51:55]TotalCounter-15 starts on normal for chr21][0m[2K[96mProgress:[0m |████████--------------------------------| [96m20.8% Complete[0m [96m[[2026-Mar-18 19:51:57]TotalCounter-15 ends on normal for chr21][0m[2K[96mProgress:[0m |████████--------------------------------| [96m20.8% Complete[0m [96m[[2026-Mar-18 19:51:57]TotalCounter-15 starts on normal for chr22][0m[2K[96mProgress:[0m |████████--------------------------------| [96m21.9% Complete[0m [96m[[2026-Mar-18 19:51:59]TotalCounter-16 ends on normal for chr19][0m[2K[96mProgress:[0m |████████--------------------------------| [96m21.9% Complete[0m [96m[[2026-Mar-18 19:51:59]TotalCounter-16 starts on normal for chrX][0m[2K[96mProgress:[0m |█████████-------------------------------| [96m22.9% Complete[0m [96m[[2026-Mar-18 19:52:03]TotalCounter-15 ends on normal for chr22][0m[2K[96mProgress:[0m |█████████-------------------------------| [96m22.9% Complete[0m [96m[[2026-Mar-18 19:52:03]TotalCounter-15 starts on normal for chrY][0m[2K[96mProgress:[0m |█████████-------------------------------| [96m24.0% Complete[0m [96m[[2026-Mar-18 19:52:03]TotalCounter-15 ends on normal for chrY][0m[2K[96mProgress:[0m |█████████-------------------------------| [96m24.0% Complete[0m [96m[[2026-Mar-18 19:52:03]TotalCounter-15 starts on CRUK0001_SU_T1-R1 for chr1][0m[2K[96mProgress:[0m |██████████------------------------------| [96m25.0% Complete[0m [96m[[2026-Mar-18 19:52:04]TotalCounter-16 ends on normal for chrX][0m[2K[96mProgress:[0m |██████████------------------------------| [96m25.0% Complete[0m [96m[[2026-Mar-18 19:52:04]TotalCounter-16 starts on CRUK0001_SU_T1-R1 for chr2][0m[2K[96mProgress:[0m |██████████------------------------------| [96m26.0% Complete[0m [96m[[2026-Mar-18 19:52:19]TotalCounter-16 ends on CRUK0001_SU_T1-R1 for chr2][0m[2K[96mProgress:[0m |██████████------------------------------| [96m26.0% Complete[0m [96m[[2026-Mar-18 19:52:19]TotalCounter-16 starts on CRUK0001_SU_T1-R1 for chr3][0m[2K[96mProgress:[0m |██████████------------------------------| [96m27.1% Complete[0m [96m[[2026-Mar-18 19:52:23]TotalCounter-15 ends on CRUK0001_SU_T1-R1 for chr1][0m[2K[96mProgress:[0m |██████████------------------------------| [96m27.1% Complete[0m [96m[[2026-Mar-18 19:52:23]TotalCounter-15 starts on CRUK0001_SU_T1-R1 for chr4][0m[2K[96mProgress:[0m |███████████-----------------------------| [96m28.1% Complete[0m [96m[[2026-Mar-18 19:52:30]TotalCounter-16 ends on CRUK0001_SU_T1-R1 for chr3][0m[2K[96mProgress:[0m |███████████-----------------------------| [96m28.1% Complete[0m [96m[[2026-Mar-18 19:52:30]TotalCounter-16 starts on CRUK0001_SU_T1-R1 for chr5][0m[2K[96mProgress:[0m |███████████-----------------------------| [96m29.2% Complete[0m [96m[[2026-Mar-18 19:52:31]TotalCounter-15 ends on CRUK0001_SU_T1-R1 for chr4][0m[2K[96mProgress:[0m |███████████-----------------------------| [96m29.2% Complete[0m [96m[[2026-Mar-18 19:52:31]TotalCounter-15 starts on CRUK0001_SU_T1-R1 for chr6][0m[2K[96mProgress:[0m |████████████----------------------------| [96m30.2% Complete[0m [96m[[2026-Mar-18 19:52:39]TotalCounter-16 ends on CRUK0001_SU_T1-R1 for chr5][0m[2K[96mProgress:[0m |████████████----------------------------| [96m30.2% Complete[0m [96m[[2026-Mar-18 19:52:39]TotalCounter-16 starts on CRUK0001_SU_T1-R1 for chr7][0m[2K[96mProgress:[0m |████████████----------------------------| [96m31.2% Complete[0m [96m[[2026-Mar-18 19:52:40]TotalCounter-15 ends on CRUK0001_SU_T1-R1 for chr6][0m[2K[96mProgress:[0m |████████████----------------------------| [96m31.2% Complete[0m [96m[[2026-Mar-18 19:52:40]TotalCounter-15 starts on CRUK0001_SU_T1-R1 for chr8][0m[2K[96mProgress:[0m |████████████----------------------------| [96m32.3% Complete[0m [96m[[2026-Mar-18 19:52:48]TotalCounter-15 ends on CRUK0001_SU_T1-R1 for chr8][0m[2K[96mProgress:[0m |████████████----------------------------| [96m32.3% Complete[0m [96m[[2026-Mar-18 19:52:48]TotalCounter-15 starts on CRUK0001_SU_T1-R1 for chr9][0m[2K[96mProgress:[0m |█████████████---------------------------| [96m33.3% Complete[0m [96m[[2026-Mar-18 19:52:52]TotalCounter-16 ends on CRUK0001_SU_T1-R1 for chr7][0m[2K[96mProgress:[0m |█████████████---------------------------| [96m33.3% Complete[0m [96m[[2026-Mar-18 19:52:52]TotalCounter-16 starts on CRUK0001_SU_T1-R1 for chr10][0m[2K[96mProgress:[0m |█████████████---------------------------| [96m34.4% Complete[0m [96m[[2026-Mar-18 19:52:56]TotalCounter-15 ends on CRUK0001_SU_T1-R1 for chr9][0m[2K[96mProgress:[0m |█████████████---------------------------| [96m34.4% Complete[0m [96m[[2026-Mar-18 19:52:56]TotalCounter-15 starts on CRUK0001_SU_T1-R1 for chr11][0m[2K[96mProgress:[0m |██████████████--------------------------| [96m35.4% Complete[0m [96m[[2026-Mar-18 19:52:59]TotalCounter-16 ends on CRUK0001_SU_T1-R1 for chr10][0m[2K[96mProgress:[0m |██████████████--------------------------| [96m35.4% Complete[0m [96m[[2026-Mar-18 19:52:59]TotalCounter-16 starts on CRUK0001_SU_T1-R1 for chr12][0m[2K[96mProgress:[0m |██████████████--------------------------| [96m36.5% Complete[0m [96m[[2026-Mar-18 19:53:08]TotalCounter-15 ends on CRUK0001_SU_T1-R1 for chr11][0m[2K[96mProgress:[0m |██████████████--------------------------| [96m36.5% Complete[0m [96m[[2026-Mar-18 19:53:08]TotalCounter-15 starts on CRUK0001_SU_T1-R1 for chr13][0m[2K[96mProgress:[0m |███████████████-------------------------| [96m37.5% Complete[0m [96m[[2026-Mar-18 19:53:10]TotalCounter-16 ends on CRUK0001_SU_T1-R1 for chr12][0m[2K[96mProgress:[0m |███████████████-------------------------| [96m37.5% Complete[0m [96m[[2026-Mar-18 19:53:10]TotalCounter-16 starts on CRUK0001_SU_T1-R1 for chr14][0m[2K[96mProgress:[0m |███████████████-------------------------| [96m38.5% Complete[0m [96m[[2026-Mar-18 19:53:11]TotalCounter-15 ends on CRUK0001_SU_T1-R1 for chr13][0m[2K[96mProgress:[0m |███████████████-------------------------| [96m38.5% Complete[0m [96m[[2026-Mar-18 19:53:11]TotalCounter-15 starts on CRUK0001_SU_T1-R1 for chr15][0m[2K[96mProgress:[0m |███████████████-------------------------| [96m39.6% Complete[0m [96m[[2026-Mar-18 19:53:16]TotalCounter-16 ends on CRUK0001_SU_T1-R1 for chr14][0m[2K[96mProgress:[0m |███████████████-------------------------| [96m39.6% Complete[0m [96m[[2026-Mar-18 19:53:16]TotalCounter-16 starts on CRUK0001_SU_T1-R1 for chr16][0m[2K[96mProgress:[0m |████████████████------------------------| [96m40.6% Complete[0m [96m[[2026-Mar-18 19:53:17]TotalCounter-15 ends on CRUK0001_SU_T1-R1 for chr15][0m[2K[96mProgress:[0m |████████████████------------------------| [96m40.6% Complete[0m [96m[[2026-Mar-18 19:53:17]TotalCounter-15 starts on CRUK0001_SU_T1-R1 for chr17][0m[2K[96mProgress:[0m |████████████████------------------------| [96m41.7% Complete[0m [96m[[2026-Mar-18 19:53:24]TotalCounter-16 ends on CRUK0001_SU_T1-R1 for chr16][0m[2K[96mProgress:[0m |████████████████------------------------| [96m41.7% Complete[0m [96m[[2026-Mar-18 19:53:24]TotalCounter-16 starts on CRUK0001_SU_T1-R1 for chr18][0m[2K[96mProgress:[0m |█████████████████-----------------------| [96m42.7% Complete[0m [96m[[2026-Mar-18 19:53:28]TotalCounter-16 ends on CRUK0001_SU_T1-R1 for chr18][0m[2K[96mProgress:[0m |█████████████████-----------------------| [96m42.7% Complete[0m [96m[[2026-Mar-18 19:53:28]TotalCounter-16 starts on CRUK0001_SU_T1-R1 for chr19][0m[2K[96mProgress:[0m |█████████████████-----------------------| [96m43.8% Complete[0m [96m[[2026-Mar-18 19:53:29]TotalCounter-15 ends on CRUK0001_SU_T1-R1 for chr17][0m[2K[96mProgress:[0m |█████████████████-----------------------| [96m43.8% Complete[0m [96m[[2026-Mar-18 19:53:29]TotalCounter-15 starts on CRUK0001_SU_T1-R1 for chr20][0m[2K[96mProgress:[0m |█████████████████-----------------------| [96m44.8% Complete[0m [96m[[2026-Mar-18 19:53:36]TotalCounter-15 ends on CRUK0001_SU_T1-R1 for chr20][0m[2K[96mProgress:[0m |█████████████████-----------------------| [96m44.8% Complete[0m [96m[[2026-Mar-18 19:53:36]TotalCounter-15 starts on CRUK0001_SU_T1-R1 for chr21][0m[2K[96mProgress:[0m |██████████████████----------------------| [96m45.8% Complete[0m [96m[[2026-Mar-18 19:53:38]TotalCounter-15 ends on CRUK0001_SU_T1-R1 for chr21][0m[2K[96mProgress:[0m |██████████████████----------------------| [96m45.8% Complete[0m [96m[[2026-Mar-18 19:53:38]TotalCounter-15 starts on CRUK0001_SU_T1-R1 for chr22][0m[2K[96mProgress:[0m |██████████████████----------------------| [96m46.9% Complete[0m [96m[[2026-Mar-18 19:53:41]TotalCounter-16 ends on CRUK0001_SU_T1-R1 for chr19][0m[2K[96mProgress:[0m |██████████████████----------------------| [96m46.9% Complete[0m [96m[[2026-Mar-18 19:53:41]TotalCounter-16 starts on CRUK0001_SU_T1-R1 for chrX][0m[2K[96mProgress:[0m |███████████████████---------------------| [96m47.9% Complete[0m [96m[[2026-Mar-18 19:53:43]TotalCounter-15 ends on CRUK0001_SU_T1-R1 for chr22][0m[2K[96mProgress:[0m |███████████████████---------------------| [96m47.9% Complete[0m [96m[[2026-Mar-18 19:53:43]TotalCounter-15 starts on CRUK0001_SU_T1-R1 for chrY][0m[2K[96mProgress:[0m |███████████████████---------------------| [96m49.0% Complete[0m [96m[[2026-Mar-18 19:53:43]TotalCounter-15 ends on CRUK0001_SU_T1-R1 for chrY][0m[2K[96mProgress:[0m |███████████████████---------------------| [96m49.0% Complete[0m [96m[[2026-Mar-18 19:53:43]TotalCounter-15 starts on CRUK0001_SU_T1-R2 for chr1][0m[2K[96mProgress:[0m |████████████████████--------------------| [96m50.0% Complete[0m [96m[[2026-Mar-18 19:53:46]TotalCounter-16 ends on CRUK0001_SU_T1-R1 for chrX][0m[2K[96mProgress:[0m |████████████████████--------------------| [96m50.0% Complete[0m [96m[[2026-Mar-18 19:53:46]TotalCounter-16 starts on CRUK0001_SU_T1-R2 for chr2][0m[2K[96mProgress:[0m |████████████████████--------------------| [96m51.0% Complete[0m [96m[[2026-Mar-18 19:54:00]TotalCounter-16 ends on CRUK0001_SU_T1-R2 for chr2][0m[2K[96mProgress:[0m |████████████████████--------------------| [96m51.0% Complete[0m [96m[[2026-Mar-18 19:54:00]TotalCounter-16 starts on CRUK0001_SU_T1-R2 for chr3][0m[2K[96mProgress:[0m |████████████████████--------------------| [96m52.1% Complete[0m [96m[[2026-Mar-18 19:54:01]TotalCounter-15 ends on CRUK0001_SU_T1-R2 for chr1][0m[2K[96mProgress:[0m |████████████████████--------------------| [96m52.1% Complete[0m [96m[[2026-Mar-18 19:54:01]TotalCounter-15 starts on CRUK0001_SU_T1-R2 for chr4][0m[2K[96mProgress:[0m |█████████████████████-------------------| [96m53.1% Complete[0m [96m[[2026-Mar-18 19:54:09]TotalCounter-15 ends on CRUK0001_SU_T1-R2 for chr4][0m[2K[96mProgress:[0m |█████████████████████-------------------| [96m53.1% Complete[0m [96m[[2026-Mar-18 19:54:09]TotalCounter-15 starts on CRUK0001_SU_T1-R2 for chr5][0m[2K[96mProgress:[0m |█████████████████████-------------------| [96m54.2% Complete[0m [96m[[2026-Mar-18 19:54:10]TotalCounter-16 ends on CRUK0001_SU_T1-R2 for chr3][0m[2K[96mProgress:[0m |█████████████████████-------------------| [96m54.2% Complete[0m [96m[[2026-Mar-18 19:54:10]TotalCounter-16 starts on CRUK0001_SU_T1-R2 for chr6][0m[2K[96mProgress:[0m |██████████████████████------------------| [96m55.2% Complete[0m [96m[[2026-Mar-18 19:54:18]TotalCounter-15 ends on CRUK0001_SU_T1-R2 for chr5][0m[2K[96mProgress:[0m |██████████████████████------------------| [96m55.2% Complete[0m [96m[[2026-Mar-18 19:54:18]TotalCounter-15 starts on CRUK0001_SU_T1-R2 for chr7][0m[2K[96mProgress:[0m |██████████████████████------------------| [96m56.2% Complete[0m [96m[[2026-Mar-18 19:54:19]TotalCounter-16 ends on CRUK0001_SU_T1-R2 for chr6][0m[2K[96mProgress:[0m |██████████████████████------------------| [96m56.2% Complete[0m [96m[[2026-Mar-18 19:54:19]TotalCounter-16 starts on CRUK0001_SU_T1-R2 for chr8][0m[2K[96mProgress:[0m |██████████████████████------------------| [96m57.3% Complete[0m [96m[[2026-Mar-18 19:54:25]TotalCounter-16 ends on CRUK0001_SU_T1-R2 for chr8][0m[2K[96mProgress:[0m |██████████████████████------------------| [96m57.3% Complete[0m [96m[[2026-Mar-18 19:54:25]TotalCounter-16 starts on CRUK0001_SU_T1-R2 for chr9][0m[2K[96mProgress:[0m |███████████████████████-----------------| [96m58.3% Complete[0m [96m[[2026-Mar-18 19:54:28]TotalCounter-15 ends on CRUK0001_SU_T1-R2 for chr7][0m[2K[96mProgress:[0m |███████████████████████-----------------| [96m58.3% Complete[0m [96m[[2026-Mar-18 19:54:28]TotalCounter-15 starts on CRUK0001_SU_T1-R2 for chr10][0m[2K[96mProgress:[0m |███████████████████████-----------------| [96m59.4% Complete[0m [96m[[2026-Mar-18 19:54:33]TotalCounter-16 ends on CRUK0001_SU_T1-R2 for chr9][0m[2K[96mProgress:[0m |███████████████████████-----------------| [96m59.4% Complete[0m [96m[[2026-Mar-18 19:54:33]TotalCounter-16 starts on CRUK0001_SU_T1-R2 for chr11][0m[2K[96mProgress:[0m |████████████████████████----------------| [96m60.4% Complete[0m [96m[[2026-Mar-18 19:54:36]TotalCounter-15 ends on CRUK0001_SU_T1-R2 for chr10][0m[2K[96mProgress:[0m |████████████████████████----------------| [96m60.4% Complete[0m [96m[[2026-Mar-18 19:54:36]TotalCounter-15 starts on CRUK0001_SU_T1-R2 for chr12][0m[2K[96mProgress:[0m |████████████████████████----------------| [96m61.5% Complete[0m [96m[[2026-Mar-18 19:54:44]TotalCounter-16 ends on CRUK0001_SU_T1-R2 for chr11][0m[2K[96mProgress:[0m |████████████████████████----------------| [96m61.5% Complete[0m [96m[[2026-Mar-18 19:54:44]TotalCounter-16 starts on CRUK0001_SU_T1-R2 for chr13][0m[2K[96mProgress:[0m |█████████████████████████---------------| [96m62.5% Complete[0m [96m[[2026-Mar-18 19:54:46]TotalCounter-15 ends on CRUK0001_SU_T1-R2 for chr12][0m[2K[96mProgress:[0m |█████████████████████████---------------| [96m62.5% Complete[0m [96m[[2026-Mar-18 19:54:46]TotalCounter-15 starts on CRUK0001_SU_T1-R2 for chr14][0m[2K[96mProgress:[0m |█████████████████████████---------------| [96m63.5% Complete[0m [96m[[2026-Mar-18 19:54:47]TotalCounter-16 ends on CRUK0001_SU_T1-R2 for chr13][0m[2K[96mProgress:[0m |█████████████████████████---------------| [96m63.5% Complete[0m [96m[[2026-Mar-18 19:54:47]TotalCounter-16 starts on CRUK0001_SU_T1-R2 for chr15][0m[2K[96mProgress:[0m |█████████████████████████---------------| [96m64.6% Complete[0m [96m[[2026-Mar-18 19:54:52]TotalCounter-15 ends on CRUK0001_SU_T1-R2 for chr14][0m[2K[96mProgress:[0m |█████████████████████████---------------| [96m64.6% Complete[0m [96m[[2026-Mar-18 19:54:52]TotalCounter-15 starts on CRUK0001_SU_T1-R2 for chr16][0m[2K[96mProgress:[0m |██████████████████████████--------------| [96m65.6% Complete[0m [96m[[2026-Mar-18 19:54:53]TotalCounter-16 ends on CRUK0001_SU_T1-R2 for chr15][0m[2K[96mProgress:[0m |██████████████████████████--------------| [96m65.6% Complete[0m [96m[[2026-Mar-18 19:54:53]TotalCounter-16 starts on CRUK0001_SU_T1-R2 for chr17][0m[2K[96mProgress:[0m |██████████████████████████--------------| [96m66.7% Complete[0m [96m[[2026-Mar-18 19:55:00]TotalCounter-15 ends on CRUK0001_SU_T1-R2 for chr16][0m[2K[96mProgress:[0m |██████████████████████████--------------| [96m66.7% Complete[0m [96m[[2026-Mar-18 19:55:00]TotalCounter-15 starts on CRUK0001_SU_T1-R2 for chr18][0m[2K[96mProgress:[0m |███████████████████████████-------------| [96m67.7% Complete[0m [96m[[2026-Mar-18 19:55:03]TotalCounter-15 ends on CRUK0001_SU_T1-R2 for chr18][0m[2K[96mProgress:[0m |███████████████████████████-------------| [96m67.7% Complete[0m [96m[[2026-Mar-18 19:55:03]TotalCounter-15 starts on CRUK0001_SU_T1-R2 for chr19][0m[2K[96mProgress:[0m |███████████████████████████-------------| [96m68.8% Complete[0m [96m[[2026-Mar-18 19:55:04]TotalCounter-16 ends on CRUK0001_SU_T1-R2 for chr17][0m[2K[96mProgress:[0m |███████████████████████████-------------| [96m68.8% Complete[0m [96m[[2026-Mar-18 19:55:04]TotalCounter-16 starts on CRUK0001_SU_T1-R2 for chr20][0m[2K[96mProgress:[0m |███████████████████████████-------------| [96m69.8% Complete[0m [96m[[2026-Mar-18 19:55:09]TotalCounter-16 ends on CRUK0001_SU_T1-R2 for chr20][0m[2K[96mProgress:[0m |███████████████████████████-------------| [96m69.8% Complete[0m [96m[[2026-Mar-18 19:55:09]TotalCounter-16 starts on CRUK0001_SU_T1-R2 for chr21][0m[2K[96mProgress:[0m |████████████████████████████------------| [96m70.8% Complete[0m [96m[[2026-Mar-18 19:55:12]TotalCounter-16 ends on CRUK0001_SU_T1-R2 for chr21][0m[2K[96mProgress:[0m |████████████████████████████------------| [96m70.8% Complete[0m [96m[[2026-Mar-18 19:55:12]TotalCounter-16 starts on CRUK0001_SU_T1-R2 for chr22][0m[2K[96mProgress:[0m |████████████████████████████------------| [96m71.9% Complete[0m [96m[[2026-Mar-18 19:55:14]TotalCounter-15 ends on CRUK0001_SU_T1-R2 for chr19][0m[2K[96mProgress:[0m |████████████████████████████------------| [96m71.9% Complete[0m [96m[[2026-Mar-18 19:55:14]TotalCounter-15 starts on CRUK0001_SU_T1-R2 for chrX][0m[2K[96mProgress:[0m |█████████████████████████████-----------| [96m72.9% Complete[0m [96m[[2026-Mar-18 19:55:16]TotalCounter-16 ends on CRUK0001_SU_T1-R2 for chr22][0m[2K[96mProgress:[0m |█████████████████████████████-----------| [96m72.9% Complete[0m [96m[[2026-Mar-18 19:55:16]TotalCounter-16 starts on CRUK0001_SU_T1-R2 for chrY][0m[2K[96mProgress:[0m |█████████████████████████████-----------| [96m74.0% Complete[0m [96m[[2026-Mar-18 19:55:17]TotalCounter-16 ends on CRUK0001_SU_T1-R2 for chrY][0m[2K[96mProgress:[0m |█████████████████████████████-----------| [96m74.0% Complete[0m [96m[[2026-Mar-18 19:55:17]TotalCounter-16 starts on CRUK0001_SU_T1-R3 for chr1][0m[2K[96mProgress:[0m |██████████████████████████████----------| [96m75.0% Complete[0m [96m[[2026-Mar-18 19:55:18]TotalCounter-15 ends on CRUK0001_SU_T1-R2 for chrX][0m[2K[96mProgress:[0m |██████████████████████████████----------| [96m75.0% Complete[0m [96m[[2026-Mar-18 19:55:18]TotalCounter-15 starts on CRUK0001_SU_T1-R3 for chr2][0m[2K[96mProgress:[0m |██████████████████████████████----------| [96m75.0% Complete[0m [96m[[2026-Mar-18 19:55:32][93mTotalCounter-15: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr2)[0m][0m[2K[96mProgress:[0m |██████████████████████████████----------| [96m76.0% Complete[0m [96m[[2026-Mar-18 19:55:32]TotalCounter-15 ends on CRUK0001_SU_T1-R3 for chr2][0m[2K[96mProgress:[0m |██████████████████████████████----------| [96m76.0% Complete[0m [96m[[2026-Mar-18 19:55:32]TotalCounter-15 starts on CRUK0001_SU_T1-R3 for chr3][0m[2K[96mProgress:[0m |██████████████████████████████----------| [96m76.0% Complete[0m [96m[[2026-Mar-18 19:55:35][93mTotalCounter-16: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr1)[0m][0m[2K[96mProgress:[0m |██████████████████████████████----------| [96m77.1% Complete[0m [96m[[2026-Mar-18 19:55:35]TotalCounter-16 ends on CRUK0001_SU_T1-R3 for chr1][0m[2K[96mProgress:[0m |██████████████████████████████----------| [96m77.1% Complete[0m [96m[[2026-Mar-18 19:55:35]TotalCounter-16 starts on CRUK0001_SU_T1-R3 for chr4][0m[2K[96mProgress:[0m |██████████████████████████████----------| [96m77.1% Complete[0m [96m[[2026-Mar-18 19:55:42][93mTotalCounter-15: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr3)[0m][0m[2K[96mProgress:[0m |███████████████████████████████---------| [96m78.1% Complete[0m [96m[[2026-Mar-18 19:55:42]TotalCounter-15 ends on CRUK0001_SU_T1-R3 for chr3][0m[2K[96mProgress:[0m |███████████████████████████████---------| [96m78.1% Complete[0m [96m[[2026-Mar-18 19:55:42]TotalCounter-15 starts on CRUK0001_SU_T1-R3 for chr5][0m[2K[96mProgress:[0m |███████████████████████████████---------| [96m78.1% Complete[0m [96m[[2026-Mar-18 19:55:43][93mTotalCounter-16: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr4)[0m][0m[2K[96mProgress:[0m |███████████████████████████████---------| [96m79.2% Complete[0m [96m[[2026-Mar-18 19:55:43]TotalCounter-16 ends on CRUK0001_SU_T1-R3 for chr4][0m[2K[96mProgress:[0m |███████████████████████████████---------| [96m79.2% Complete[0m [96m[[2026-Mar-18 19:55:43]TotalCounter-16 starts on CRUK0001_SU_T1-R3 for chr6][0m[2K[96mProgress:[0m |███████████████████████████████---------| [96m79.2% Complete[0m [96m[[2026-Mar-18 19:55:50][93mTotalCounter-15: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr5)[0m][0m[2K[96mProgress:[0m |████████████████████████████████--------| [96m80.2% Complete[0m [96m[[2026-Mar-18 19:55:50]TotalCounter-15 ends on CRUK0001_SU_T1-R3 for chr5][0m[2K[96mProgress:[0m |████████████████████████████████--------| [96m80.2% Complete[0m [96m[[2026-Mar-18 19:55:50]TotalCounter-15 starts on CRUK0001_SU_T1-R3 for chr7][0m[2K[96mProgress:[0m |████████████████████████████████--------| [96m80.2% Complete[0m [96m[[2026-Mar-18 19:55:52][93mTotalCounter-16: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr6)[0m][0m[2K[96mProgress:[0m |████████████████████████████████--------| [96m81.2% Complete[0m [96m[[2026-Mar-18 19:55:52]TotalCounter-16 ends on CRUK0001_SU_T1-R3 for chr6][0m[2K[96mProgress:[0m |████████████████████████████████--------| [96m81.2% Complete[0m [96m[[2026-Mar-18 19:55:52]TotalCounter-16 starts on CRUK0001_SU_T1-R3 for chr8][0m[2K[96mProgress:[0m |████████████████████████████████--------| [96m81.2% Complete[0m [96m[[2026-Mar-18 19:55:58][93mTotalCounter-16: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr8)[0m][0m[2K[96mProgress:[0m |████████████████████████████████--------| [96m82.3% Complete[0m [96m[[2026-Mar-18 19:55:58]TotalCounter-16 ends on CRUK0001_SU_T1-R3 for chr8][0m[2K[96mProgress:[0m |████████████████████████████████--------| [96m82.3% Complete[0m [96m[[2026-Mar-18 19:55:58]TotalCounter-16 starts on CRUK0001_SU_T1-R3 for chr9][0m[2K[96mProgress:[0m |████████████████████████████████--------| [96m82.3% Complete[0m [96m[[2026-Mar-18 19:56:00][93mTotalCounter-15: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr7)[0m][0m[2K[96mProgress:[0m |█████████████████████████████████-------| [96m83.3% Complete[0m [96m[[2026-Mar-18 19:56:00]TotalCounter-15 ends on CRUK0001_SU_T1-R3 for chr7][0m[2K[96mProgress:[0m |█████████████████████████████████-------| [96m83.3% Complete[0m [96m[[2026-Mar-18 19:56:00]TotalCounter-15 starts on CRUK0001_SU_T1-R3 for chr10][0m[2K[96mProgress:[0m |█████████████████████████████████-------| [96m83.3% Complete[0m [96m[[2026-Mar-18 19:56:05][93mTotalCounter-16: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr9)[0m][0m[2K[96mProgress:[0m |█████████████████████████████████-------| [96m84.4% Complete[0m [96m[[2026-Mar-18 19:56:05]TotalCounter-16 ends on CRUK0001_SU_T1-R3 for chr9][0m[2K[96mProgress:[0m |█████████████████████████████████-------| [96m84.4% Complete[0m [96m[[2026-Mar-18 19:56:05]TotalCounter-16 starts on CRUK0001_SU_T1-R3 for chr11][0m[2K[96mProgress:[0m |█████████████████████████████████-------| [96m84.4% Complete[0m [96m[[2026-Mar-18 19:56:08][93mTotalCounter-15: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr10)[0m][0m[2K[96mProgress:[0m |██████████████████████████████████------| [96m85.4% Complete[0m [96m[[2026-Mar-18 19:56:08]TotalCounter-15 ends on CRUK0001_SU_T1-R3 for chr10][0m[2K[96mProgress:[0m |██████████████████████████████████------| [96m85.4% Complete[0m [96m[[2026-Mar-18 19:56:08]TotalCounter-15 starts on CRUK0001_SU_T1-R3 for chr12][0m[2K[96mProgress:[0m |██████████████████████████████████------| [96m85.4% Complete[0m [96m[[2026-Mar-18 19:56:16][93mTotalCounter-16: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr11)[0m][0m[2K[96mProgress:[0m |██████████████████████████████████------| [96m86.5% Complete[0m [96m[[2026-Mar-18 19:56:16]TotalCounter-16 ends on CRUK0001_SU_T1-R3 for chr11][0m[2K[96mProgress:[0m |██████████████████████████████████------| [96m86.5% Complete[0m [96m[[2026-Mar-18 19:56:16]TotalCounter-16 starts on CRUK0001_SU_T1-R3 for chr13][0m[2K[96mProgress:[0m |██████████████████████████████████------| [96m86.5% Complete[0m [96m[[2026-Mar-18 19:56:18][93mTotalCounter-15: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr12)[0m][0m[2K[96mProgress:[0m |███████████████████████████████████-----| [96m87.5% Complete[0m [96m[[2026-Mar-18 19:56:18]TotalCounter-15 ends on CRUK0001_SU_T1-R3 for chr12][0m[2K[96mProgress:[0m |███████████████████████████████████-----| [96m87.5% Complete[0m [96m[[2026-Mar-18 19:56:18]TotalCounter-15 starts on CRUK0001_SU_T1-R3 for chr14][0m[2K[96mProgress:[0m |███████████████████████████████████-----| [96m87.5% Complete[0m [96m[[2026-Mar-18 19:56:20][93mTotalCounter-16: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr13)[0m][0m[2K[96mProgress:[0m |███████████████████████████████████-----| [96m88.5% Complete[0m [96m[[2026-Mar-18 19:56:20]TotalCounter-16 ends on CRUK0001_SU_T1-R3 for chr13][0m[2K[96mProgress:[0m |███████████████████████████████████-----| [96m88.5% Complete[0m [96m[[2026-Mar-18 19:56:20]TotalCounter-16 starts on CRUK0001_SU_T1-R3 for chr15][0m[2K[96mProgress:[0m |███████████████████████████████████-----| [96m88.5% Complete[0m [96m[[2026-Mar-18 19:56:23][93mTotalCounter-15: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr14)[0m][0m[2K[96mProgress:[0m |███████████████████████████████████-----| [96m89.6% Complete[0m [96m[[2026-Mar-18 19:56:23]TotalCounter-15 ends on CRUK0001_SU_T1-R3 for chr14][0m[2K[96mProgress:[0m |███████████████████████████████████-----| [96m89.6% Complete[0m [96m[[2026-Mar-18 19:56:23]TotalCounter-15 starts on CRUK0001_SU_T1-R3 for chr16][0m[2K[96mProgress:[0m |███████████████████████████████████-----| [96m89.6% Complete[0m [96m[[2026-Mar-18 19:56:26][93mTotalCounter-16: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr15)[0m][0m[2K[96mProgress:[0m |████████████████████████████████████----| [96m90.6% Complete[0m [96m[[2026-Mar-18 19:56:26]TotalCounter-16 ends on CRUK0001_SU_T1-R3 for chr15][0m[2K[96mProgress:[0m |████████████████████████████████████----| [96m90.6% Complete[0m [96m[[2026-Mar-18 19:56:26]TotalCounter-16 starts on CRUK0001_SU_T1-R3 for chr17][0m[2K[96mProgress:[0m |████████████████████████████████████----| [96m90.6% Complete[0m [96m[[2026-Mar-18 19:56:31][93mTotalCounter-15: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr16)[0m][0m[2K[96mProgress:[0m |████████████████████████████████████----| [96m91.7% Complete[0m [96m[[2026-Mar-18 19:56:31]TotalCounter-15 ends on CRUK0001_SU_T1-R3 for chr16][0m[2K[96mProgress:[0m |████████████████████████████████████----| [96m91.7% Complete[0m [96m[[2026-Mar-18 19:56:31]TotalCounter-15 starts on CRUK0001_SU_T1-R3 for chr18][0m[2K[96mProgress:[0m |████████████████████████████████████----| [96m91.7% Complete[0m [96m[[2026-Mar-18 19:56:34][93mTotalCounter-15: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr18)[0m][0m[2K[96mProgress:[0m |█████████████████████████████████████---| [96m92.7% Complete[0m [96m[[2026-Mar-18 19:56:34]TotalCounter-15 ends on CRUK0001_SU_T1-R3 for chr18][0m[2K[96mProgress:[0m |█████████████████████████████████████---| [96m92.7% Complete[0m [96m[[2026-Mar-18 19:56:34]TotalCounter-15 starts on CRUK0001_SU_T1-R3 for chr19][0m[2K[96mProgress:[0m |█████████████████████████████████████---| [96m92.7% Complete[0m [96m[[2026-Mar-18 19:56:37][93mTotalCounter-16: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr17)[0m][0m[2K[96mProgress:[0m |█████████████████████████████████████---| [96m93.8% Complete[0m [96m[[2026-Mar-18 19:56:37]TotalCounter-16 ends on CRUK0001_SU_T1-R3 for chr17][0m[2K[96mProgress:[0m |█████████████████████████████████████---| [96m93.8% Complete[0m [96m[[2026-Mar-18 19:56:37]TotalCounter-16 starts on CRUK0001_SU_T1-R3 for chr20][0m[2K[96mProgress:[0m |█████████████████████████████████████---| [96m93.8% Complete[0m [96m[[2026-Mar-18 19:56:42][93mTotalCounter-16: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr20)[0m][0m[2K[96mProgress:[0m |█████████████████████████████████████---| [96m94.8% Complete[0m [96m[[2026-Mar-18 19:56:42]TotalCounter-16 ends on CRUK0001_SU_T1-R3 for chr20][0m[2K[96mProgress:[0m |█████████████████████████████████████---| [96m94.8% Complete[0m [96m[[2026-Mar-18 19:56:42]TotalCounter-16 starts on CRUK0001_SU_T1-R3 for chr21][0m[2K[96mProgress:[0m |█████████████████████████████████████---| [96m94.8% Complete[0m [96m[[2026-Mar-18 19:56:44][93mTotalCounter-16: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr21)[0m][0m[2K[96mProgress:[0m |██████████████████████████████████████--| [96m95.8% Complete[0m [96m[[2026-Mar-18 19:56:44]TotalCounter-16 ends on CRUK0001_SU_T1-R3 for chr21][0m[2K[96mProgress:[0m |██████████████████████████████████████--| [96m95.8% Complete[0m [96m[[2026-Mar-18 19:56:44]TotalCounter-16 starts on CRUK0001_SU_T1-R3 for chr22][0m[2K[96mProgress:[0m |██████████████████████████████████████--| [96m95.8% Complete[0m [96m[[2026-Mar-18 19:56:46][93mTotalCounter-15: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr19)[0m][0m[2K[96mProgress:[0m |██████████████████████████████████████--| [96m96.9% Complete[0m [96m[[2026-Mar-18 19:56:46]TotalCounter-15 ends on CRUK0001_SU_T1-R3 for chr19][0m[2K[96mProgress:[0m |██████████████████████████████████████--| [96m96.9% Complete[0m [96m[[2026-Mar-18 19:56:46]TotalCounter-15 starts on CRUK0001_SU_T1-R3 for chrX][0m[2K[96mProgress:[0m |██████████████████████████████████████--| [96m96.9% Complete[0m [96m[[2026-Mar-18 19:56:49][93mTotalCounter-16: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chr22)[0m][0m[2K[96mProgress:[0m |███████████████████████████████████████-| [96m97.9% Complete[0m [96m[[2026-Mar-18 19:56:49]TotalCounter-16 ends on CRUK0001_SU_T1-R3 for chr22][0m[2K[96mProgress:[0m |███████████████████████████████████████-| [96m97.9% Complete[0m [96m[[2026-Mar-18 19:56:49]TotalCounter-16 starts on CRUK0001_SU_T1-R3 for chrY][0m[2K[96mProgress:[0m |███████████████████████████████████████-| [96m97.9% Complete[0m [96m[[2026-Mar-18 19:56:50][93mTotalCounter-16: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chrY)[0m][0m[2K[96mProgress:[0m |███████████████████████████████████████-| [96m99.0% Complete[0m [96m[[2026-Mar-18 19:56:50]TotalCounter-16 ends on CRUK0001_SU_T1-R3 for chrY][0m[2K[96mProgress:[0m |███████████████████████████████████████-| [96m99.0% Complete[0m [96m[[2026-Mar-18 19:56:50][93mTotalCounter-15: samtools warns "[W::hts_idx_load3] The index file is older than the data file: /mnt/data/projects/phylogeny.sample/tracerx/CRUK0001_SU_T1-R3.bai
+"on (sample=CRUK0001_SU_T1-R3, chromosome=chrX)[0m][0m[2K[96mProgress:[0m |████████████████████████████████████████| [96m100.0% Complete[0m [96m[[2026-Mar-18 19:56:50]TotalCounter-15 ends on CRUK0001_SU_T1-R3 for chrX][0m
+[1m[95m[2026-Mar-18 19:56:50]# Writing the total read counts for all samples in /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/rdr/total.tsv
+[0m[92mFound phasing file, including phasing in binning process.
+[0m[1m[95m[2026-Mar-18 19:56:50]# Parsing and checking input arguments
+[0m[92mIdentified 24 chromosomes.
+[0m[92m
+	baffile: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/baf/tumor.1bed
+	outfile: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/bb/bulk.bb
+	referencefasta: /mnt/data/projects/space.and.time.monika/helper_files/hg38.fa
+	sample_names: ['normal', 'CRUK0001_SU_T1-R1', 'CRUK0001_SU_T1-R2', 'CRUK0001_SU_T1-R3']
+	min_snp_reads: 5000
+	min_total_reads: 5000
+	use_chr: True
+	processes: 1
+	chromosomes: ['chr1', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr2', 'chr20', 'chr21', 'chr22', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chrX', 'chrY']
+	array: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/rdr
+	totalcounts: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/rdr/total.tsv
+	phase: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/phase/phased.vcf.gz
+	blocksize: 25000
+	max_snps_per_block: 10
+	test_alpha: 0.1
+	multisample: True
+	ref_version: hg38
+[0m[92mLoading intermediate files for chromosome chr1
+[0m[92mBinning p arm of chromosome chr1
+[0m[1m[95m[2026-Mar-18 19:56:58]Correcting haplotype switches on p arm...
+[0m[92mFound haplotype switches in  17.65% of bins
+[0m[92mChecking haplotype switching using [20] segments
+[0m[92mIdentified 8 segments with haplotype switching
+[0m204, 3,                         (68, 3), (68, 3) (204,)
+[92mBinning q arm of chromosome chr1
+[0m[1m[95m[2026-Mar-18 19:57:04]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  3.28% of bins
+[0m[92mChecking haplotype switching using [20] segments
+[0m[92mIdentified 2 segments with haplotype switching
+[0m[92mDone chromosome chr1
+[0m[92mLoading intermediate files for chromosome chr10
+[0m[92mBinning p arm of chromosome chr10
+[0m[1m[95m[2026-Mar-18 19:57:06]Correcting haplotype switches on p arm...
+[0m[92mOnly 14 bins < 20 segments parameter, using 1 segment instead.
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m42, 3,                         (14, 3), (14, 3) (42,)
+[92mBinning q arm of chromosome chr10
+[0m[1m[95m[2026-Mar-18 19:57:11]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m[92mDone chromosome chr10
+[0m[92mLoading intermediate files for chromosome chr11
+[0m[92mBinning p arm of chromosome chr11
+[0m[1m[95m[2026-Mar-18 19:57:14]Correcting haplotype switches on p arm...
+[0m[92mFound haplotype switches in  5.26% of bins
+[0m[92mChecking haplotype switching using [20] segments
+[0m[92mIdentified 1 segments with haplotype switching
+[0m114, 3,                         (38, 3), (38, 3) (114,)
+[92mBinning q arm of chromosome chr11
+[0m[1m[95m[2026-Mar-18 19:57:19]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  16.28% of bins
+[0m[92mChecking haplotype switching using [20] segments
+[0m[92mIdentified 3 segments with haplotype switching
+[0m[92mDone chromosome chr11
+[0m[92mLoading intermediate files for chromosome chr12
+[0m[92mBinning p arm of chromosome chr12
+[0m[1m[95m[2026-Mar-18 19:57:21]Correcting haplotype switches on p arm...
+[0m[92mOnly 19 bins < 20 segments parameter, using 1 segment instead.
+[0m[92mFound haplotype switches in  15.79% of bins
+[0m[92mChecking haplotype switching using [1] segments
+[0m[92mIdentified 1 segments with haplotype switching
+[0m57, 3,                         (19, 3), (19, 3) (57,)
+[92mBinning q arm of chromosome chr12
+[0m[1m[95m[2026-Mar-18 19:57:25]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m[92mDone chromosome chr12
+[0m[92mLoading intermediate files for chromosome chr13
+[0m[92mBinning p arm of chromosome chr13
+[0m[92mNo SNPs found in p arm for chr13
+[0m[92mBinning q arm of chromosome chr13
+[0m[1m[95m[2026-Mar-18 19:57:29]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m[92mDone chromosome chr13
+[0m[92mLoading intermediate files for chromosome chr14
+[0m[92mBinning p arm of chromosome chr14
+[0m[93mWARNING: found only 1 bin in chromosome arm, may not meet MSR and MTR	[0m[92mBinning q arm of chromosome chr14
+[0m[1m[95m[2026-Mar-18 19:57:34]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  4.35% of bins
+[0m[92mChecking haplotype switching using [20] segments
+[0m[92mIdentified 1 segments with haplotype switching
+[0m[92mDone chromosome chr14
+[0m[92mLoading intermediate files for chromosome chr15
+[0m[92mBinning p arm of chromosome chr15
+[0m[93mWARNING: found only 1 bin in chromosome arm, may not meet MSR and MTR	[0m[92mBinning q arm of chromosome chr15
+[0m[1m[95m[2026-Mar-18 19:57:39]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  23.26% of bins
+[0m[92mChecking haplotype switching using [20] segments
+[0m[92mIdentified 6 segments with haplotype switching
+[0m[92mDone chromosome chr15
+[0m[92mLoading intermediate files for chromosome chr16
+[0m[92mBinning p arm of chromosome chr16
+[0m[1m[95m[2026-Mar-18 19:57:42]Correcting haplotype switches on p arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m105, 3,                         (35, 3), (35, 3) (105,)
+[92mBinning q arm of chromosome chr16
+[0m[1m[95m[2026-Mar-18 19:57:45]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m[92mDone chromosome chr16
+[0m[92mLoading intermediate files for chromosome chr17
+[0m[92mBinning p arm of chromosome chr17
+[0m[1m[95m[2026-Mar-18 19:57:48]Correcting haplotype switches on p arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m93, 3,                         (31, 3), (31, 3) (93,)
+[92mBinning q arm of chromosome chr17
+[0m[1m[95m[2026-Mar-18 19:57:53]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  10.34% of bins
+[0m[92mChecking haplotype switching using [20] segments
+[0m[92mIdentified 3 segments with haplotype switching
+[0m[92mDone chromosome chr17
+[0m[92mLoading intermediate files for chromosome chr18
+[0m[92mBinning p arm of chromosome chr18
+[0m[1m[95m[2026-Mar-18 19:57:54]Correcting haplotype switches on p arm...
+[0m[92mOnly 7 bins < 20 segments parameter, using 1 segment instead.
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m21, 3,                         (7, 3), (7, 3) (21,)
+[92mBinning q arm of chromosome chr18
+[0m[1m[95m[2026-Mar-18 19:57:57]Correcting haplotype switches on q arm...
+[0m[92mOnly 15 bins < 20 segments parameter, using 1 segment instead.
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m[92mDone chromosome chr18
+[0m[92mLoading intermediate files for chromosome chr19
+[0m[92mBinning p arm of chromosome chr19
+[0m[1m[95m[2026-Mar-18 19:58:01]Correcting haplotype switches on p arm...
+[0m[92mFound haplotype switches in  7.69% of bins
+[0m[92mChecking haplotype switching using [20] segments
+[0m[92mIdentified 2 segments with haplotype switching
+[0m156, 3,                         (52, 3), (52, 3) (156,)
+[92mBinning q arm of chromosome chr19
+[0m[1m[95m[2026-Mar-18 19:58:05]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  16.07% of bins
+[0m[92mChecking haplotype switching using [20] segments
+[0m[92mIdentified 5 segments with haplotype switching
+[0m[92mDone chromosome chr19
+[0m[92mLoading intermediate files for chromosome chr2
+[0m[92mBinning p arm of chromosome chr2
+[0m[1m[95m[2026-Mar-18 19:58:10]Correcting haplotype switches on p arm...
+[0m[92mFound haplotype switches in  2.70% of bins
+[0m[92mChecking haplotype switching using [20] segments
+[0m[92mIdentified 1 segments with haplotype switching
+[0m111, 3,                         (37, 3), (37, 3) (111,)
+[92mBinning q arm of chromosome chr2
+[0m[1m[95m[2026-Mar-18 19:58:16]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m[92mDone chromosome chr2
+[0m[92mLoading intermediate files for chromosome chr20
+[0m[92mBinning p arm of chromosome chr20
+[0m[1m[95m[2026-Mar-18 19:58:17]Correcting haplotype switches on p arm...
+[0m[92mOnly 17 bins < 20 segments parameter, using 1 segment instead.
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m51, 3,                         (17, 3), (17, 3) (51,)
+[92mBinning q arm of chromosome chr20
+[0m[1m[95m[2026-Mar-18 19:58:21]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m[92mDone chromosome chr20
+[0m[92mLoading intermediate files for chromosome chr21
+[0m[92mBinning p arm of chromosome chr21
+[0m[1m[95m[2026-Mar-18 19:58:21]Correcting haplotype switches on p arm...
+[0m[92mOnly 3 bins < 20 segments parameter, using 1 segment instead.
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m9, 3,                         (3, 3), (3, 3) (9,)
+[92mBinning q arm of chromosome chr21
+[0m[1m[95m[2026-Mar-18 19:58:23]Correcting haplotype switches on q arm...
+[0m[92mOnly 16 bins < 20 segments parameter, using 1 segment instead.
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m[92mDone chromosome chr21
+[0m[92mLoading intermediate files for chromosome chr22
+[0m[92mBinning p arm of chromosome chr22
+[0m[1m[95m[2026-Mar-18 19:58:24]Correcting haplotype switches on p arm...
+[0m[92mOnly 3 bins < 20 segments parameter, using 1 segment instead.
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m9, 3,                         (3, 3), (3, 3) (9,)
+[92mBinning q arm of chromosome chr22
+[0m[1m[95m[2026-Mar-18 19:58:28]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  24.39% of bins
+[0m[92mChecking haplotype switching using [20] segments
+[0m[92mIdentified 7 segments with haplotype switching
+[0m[92mDone chromosome chr22
+[0m[92mLoading intermediate files for chromosome chr3
+[0m[92mBinning p arm of chromosome chr3
+[0m[1m[95m[2026-Mar-18 19:58:32]Correcting haplotype switches on p arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m114, 3,                         (38, 3), (38, 3) (114,)
+[92mBinning q arm of chromosome chr3
+[0m[1m[95m[2026-Mar-18 19:58:36]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m[92mDone chromosome chr3
+[0m[92mLoading intermediate files for chromosome chr4
+[0m[92mBinning p arm of chromosome chr4
+[0m[1m[95m[2026-Mar-18 19:58:39]Correcting haplotype switches on p arm...
+[0m[92mFound haplotype switches in  28.57% of bins
+[0m[92mChecking haplotype switching using [20] segments
+[0m[92mIdentified 4 segments with haplotype switching
+[0m63, 3,                         (21, 3), (21, 3) (63,)
+[92mBinning q arm of chromosome chr4
+[0m[1m[95m[2026-Mar-18 19:58:43]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  12.50% of bins
+[0m[92mChecking haplotype switching using [20] segments
+[0m[92mIdentified 3 segments with haplotype switching
+[0m[92mDone chromosome chr4
+[0m[92mLoading intermediate files for chromosome chr5
+[0m[92mBinning p arm of chromosome chr5
+[0m[1m[95m[2026-Mar-18 19:58:45]Correcting haplotype switches on p arm...
+[0m[92mOnly 15 bins < 20 segments parameter, using 1 segment instead.
+[0m[92mFound haplotype switches in  6.67% of bins
+[0m[92mChecking haplotype switching using [1] segments
+[0m[92mIdentified 0 segments with haplotype switching
+[0m45, 3,                         (15, 3), (15, 3) (45,)
+[92mBinning q arm of chromosome chr5
+[0m[1m[95m[2026-Mar-18 19:58:49]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m[92mDone chromosome chr5
+[0m[92mLoading intermediate files for chromosome chr6
+[0m[92mBinning p arm of chromosome chr6
+[0m[1m[95m[2026-Mar-18 19:58:53]Correcting haplotype switches on p arm...
+[0m[92mFound haplotype switches in  27.59% of bins
+[0m[92mChecking haplotype switching using [20] segments
+[0m[92mIdentified 6 segments with haplotype switching
+[0m87, 3,                         (29, 3), (29, 3) (87,)
+[92mBinning q arm of chromosome chr6
+[0m[1m[95m[2026-Mar-18 19:58:56]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  12.90% of bins
+[0m[92mChecking haplotype switching using [20] segments
+[0m[92mIdentified 3 segments with haplotype switching
+[0m[92mDone chromosome chr6
+[0m[92mLoading intermediate files for chromosome chr7
+[0m[92mBinning p arm of chromosome chr7
+[0m[1m[95m[2026-Mar-18 19:59:00]Correcting haplotype switches on p arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m129, 3,                         (43, 3), (43, 3) (129,)
+[92mBinning q arm of chromosome chr7
+[0m[1m[95m[2026-Mar-18 19:59:05]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m[92mDone chromosome chr7
+[0m[92mLoading intermediate files for chromosome chr8
+[0m[92mBinning p arm of chromosome chr8
+[0m[1m[95m[2026-Mar-18 19:59:08]Correcting haplotype switches on p arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m60, 3,                         (20, 3), (20, 3) (60,)
+[92mBinning q arm of chromosome chr8
+[0m[1m[95m[2026-Mar-18 19:59:11]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m[92mDone chromosome chr8
+[0m[92mLoading intermediate files for chromosome chr9
+[0m[92mBinning p arm of chromosome chr9
+[0m[1m[95m[2026-Mar-18 19:59:13]Correcting haplotype switches on p arm...
+[0m[92mOnly 12 bins < 20 segments parameter, using 1 segment instead.
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m36, 3,                         (12, 3), (12, 3) (36,)
+[92mBinning q arm of chromosome chr9
+[0m[1m[95m[2026-Mar-18 19:59:18]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  4.17% of bins
+[0m[92mChecking haplotype switching using [20] segments
+[0m[92mIdentified 1 segments with haplotype switching
+[0m[92mDone chromosome chr9
+[0m[92mLoading intermediate files for chromosome chrX
+[0m[92mRunning on sex chromosome -- ignoring SNPs 
+[0m[92mBinning p arm of chromosome chrX
+[0m[1m[95m[2026-Mar-18 19:59:18]Correcting haplotype switches on p arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m2067, 3,                         (689, 3), (689, 3) (2067,)
+[92mBinning q arm of chromosome chrX
+[0m[1m[95m[2026-Mar-18 19:59:18]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m[92mDone chromosome chrX
+[0m[92mLoading intermediate files for chromosome chrY
+[0m[92mRunning on sex chromosome -- ignoring SNPs 
+[0m[92mBinning p arm of chromosome chrY
+[0m[1m[95m[2026-Mar-18 19:59:18]Correcting haplotype switches on p arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m87, 3,                         (29, 3), (29, 3) (87,)
+[92mBinning q arm of chromosome chrY
+[0m[1m[95m[2026-Mar-18 19:59:18]Correcting haplotype switches on q arm...
+[0m[92mFound haplotype switches in  0.00% of bins
+[0m[92mInsufficient haplotype switching detected (<[0.01]), skipping correction.
+[0m[92mDone chromosome chrY
+[0m[1m[95m[2026-Mar-18 19:59:18]# Merging per-chromosome bb files and correcting read counts
+[0m[1m[95m[2026-Mar-18 19:59:18]# Performing GC bias correction on read depth signal
+[0m/home/splhakm/.conda/envs/hatchet2/lib/python3.9/site-packages/hatchet/utils/rd_gccorrect.py:36: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  gccorrect = bb.groupby("SAMPLE").apply(
+[1m[95m[2026-Mar-18 19:59:44]# Done
+[0m[1m[95m[2026-Mar-18 19:59:44]# Parsing and checking input arguments
+[0m[92m
+	bbfile: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/bb/bulk.bb
+	diploidbaf: 0.08
+	decoding: map
+	selection: bic
+	minK: 2
+	maxK: 30
+	exactK: 0
+	covar: diag
+	transmat: diag
+	tau: 1e-06
+	outsegments: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/bbc/bulk.seg
+	outbins: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/bbc/bulk.bbc
+	restarts: 10
+	subset: None
+	allow_gaps: False
+[0m[1m[95m[2026-Mar-18 19:59:44]# Reading the combined BB file
+[0m[1m[95m[2026-Mar-18 19:59:44]# Clustering bins by RD and BAF across tumor samples using locality
+[0mModel is not converging.  Current: 11326.249098853716 is not greater than 11326.255566782718. Delta is -0.006467929002610617
+Model is not converging.  Current: 11326.249098853717 is not greater than 11326.255566782716. Delta is -0.0064679289989726385
+Model is not converging.  Current: 11326.249098853721 is not greater than 11326.255566782726. Delta is -0.006467929004429607
+Model is not converging.  Current: 11326.249098853721 is not greater than 11326.255566782726. Delta is -0.006467929004429607
+Model is not converging.  Current: 11326.249098853717 is not greater than 11326.255566782716. Delta is -0.0064679289989726385
+Model is not converging.  Current: 11326.249098853716 is not greater than 11326.255566782718. Delta is -0.006467929002610617
+Model is not converging.  Current: 11326.249098853721 is not greater than 11326.255566782726. Delta is -0.006467929004429607
+Model is not converging.  Current: 11326.249098853716 is not greater than 11326.255566782718. Delta is -0.006467929002610617
+Model is not converging.  Current: 11326.249098853721 is not greater than 11326.255566782726. Delta is -0.006467929004429607
+Model is not converging.  Current: 11326.249098853717 is not greater than 11326.255566782716. Delta is -0.0064679289989726385
+Model is not converging.  Current: 15418.698883995128 is not greater than 15418.842358846754. Delta is -0.14347485162579687
+Model is not converging.  Current: 15418.691063608043 is not greater than 15418.846331916911. Delta is -0.15526830886847165
+Model is not converging.  Current: 15418.708922503372 is not greater than 15418.798438586777. Delta is -0.08951608340430539
+Model is not converging.  Current: 15418.7017283015 is not greater than 15418.836844492187. Delta is -0.1351161906877678
+Model is not converging.  Current: 15418.690097823834 is not greater than 15418.87164657768. Delta is -0.18154875384607294
+Model is not converging.  Current: 16062.630873629909 is not greater than 16062.678546514344. Delta is -0.047672884435087326
+Model is not converging.  Current: 16465.28807668038 is not greater than 16465.360041344982. Delta is -0.07196466460300144
+Model is not converging.  Current: 16617.71564030749 is not greater than 16617.804275636452. Delta is -0.08863532896066317
+Model is not converging.  Current: 16745.045398645194 is not greater than 16745.191254766592. Delta is -0.14585612139853765
+Model is not converging.  Current: 17032.39692227784 is not greater than 17032.450198551658. Delta is -0.05327627381848288
+Model is not converging.  Current: 17026.779359949036 is not greater than 17026.86611257085. Delta is -0.08675262181350263
+Model is not converging.  Current: 17146.56582018225 is not greater than 17146.608442960838. Delta is -0.042622778586519416
+Model is not converging.  Current: 17170.52141203304 is not greater than 17170.59436674815. Delta is -0.07295471511315554
+Model is not converging.  Current: 17398.934492986053 is not greater than 17399.157945600607. Delta is -0.22345261455484433
+Model is not converging.  Current: 17545.331820603657 is not greater than 17545.33818954345. Delta is -0.006368939793901518
+Model is not converging.  Current: 17365.81127195211 is not greater than 17365.95723582903. Delta is -0.1459638769229059
+Model is not converging.  Current: 17583.847418765134 is not greater than 17583.969993481387. Delta is -0.12257471625343896
+Model is not converging.  Current: 17501.698259201377 is not greater than 17501.75152941391. Delta is -0.05327021253106068
+Model is not converging.  Current: 17563.01041766872 is not greater than 17563.020630012506. Delta is -0.010212343786406564
+Model is not converging.  Current: 17652.824835108364 is not greater than 17652.941265209614. Delta is -0.11643010125044384
+Model is not converging.  Current: 17579.638819357042 is not greater than 17579.69627509521. Delta is -0.05745573816966498
+Model is not converging.  Current: 17714.023017218606 is not greater than 17714.064268842627. Delta is -0.041251624021242606
+Model is not converging.  Current: 17980.128803168467 is not greater than 17980.224258638536. Delta is -0.09545547006928246
+[1m[95m[2026-Mar-18 20:00:44]# Checking consistency of results
+[0m[1m[95m[2026-Mar-18 20:00:44]# Writing output
+[0m[1m[95m[2026-Mar-18 20:00:44]# Done
+[0m[95m[1m# Parsing and checking input arguments
+[0m[95m[1m# Reading input BBC file
+[0m[95m[1m# Bin's clusters are selected accordingly to the provided thresholds
+[0m[96m## Selected clusters: 
+13:	SIZE= 33.0,	# CHRS= {'chr20'}
+10:	SIZE= 61.0,	# CHRS= {'chr2', 'chr19', 'chr17', 'chr7'}
+14:	SIZE= 17.0,	# CHRS= {'chr5', 'chr12'}
+2:	SIZE= 174.0,	# CHRS= {'chr10', 'chr16', 'chr5', 'chr9', 'chr7', 'chr17', 'chr12'}
+7:	SIZE= 110.0,	# CHRS= {'chr16', 'chr17', 'chr9', 'chr13', 'chr3'}
+12:	SIZE= 42.0,	# CHRS= {'chr22', 'chr12', 'chr21'}
+15:	SIZE= 17.0,	# CHRS= {'chr20'}
+5:	SIZE= 123.0,	# CHRS= {'chr10', 'chr2', 'chr15', 'chr16', 'chr7', 'chr14', 'chr9', 'chr18', 'chr3', 'chr22', 'chr17', 'chr21'}
+8:	SIZE= 103.0,	# CHRS= {'chr10', 'chr15', 'chr8', 'chr9', 'chr1', 'chr21'}
+4:	SIZE= 128.0,	# CHRS= {'chr8', 'chr19', 'chr17'}
+1:	SIZE= 218.0,	# CHRS= {'chr15', 'chr14', 'chr8', 'chr4', 'chr1', 'chr22', 'chr11'}
+3:	SIZE= 146.0,	# CHRS= {'chr2', 'chr15', 'chr16', 'chr4', 'chr18', 'chr1', 'chr17', 'chr3'}
+6:	SIZE= 110.0,	# CHRS= {'chr6', 'chr1', 'chr22', 'chr3', 'chr11'}
+9:	SIZE= 68.0,	# CHRS= {'chr2', 'chr6', 'chr11'}
+11:	SIZE= 43.0,	# CHRS= {'chr7'}
+[0m[95m[1m# [RD] Plotting read-depth ratio (RDR) for all samples in /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/plots/readdepthratio.pdf
+[0m[96m## Plotting for all samples..
+[0m[96m## Plotting for CRUK0001_SU_T1-R1..
+[0m[96m## Plotting for CRUK0001_SU_T1-R2..
+[0m[96m## Plotting for CRUK0001_SU_T1-R3..
+[0m[95m[1m# [CRD] Plotting the clustered read-depth ratio (RDR) for each sample in /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/plots/readdepthratio_clustered.pdf
+[0m[96m## Plotting for CRUK0001_SU_T1-R1..
+[0m[96m## Plotting for CRUK0001_SU_T1-R2..
+[0m[96m## Plotting for CRUK0001_SU_T1-R3..
+[0m[95m[1m# [BAF] Plotting B-allele frequency (BAF) for all samples in /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/plots/ballelefrequency.pdf
+[0m[96m## Plotting for all samples..
+[0m[96m## Plotting for CRUK0001_SU_T1-R1..
+[0m[96m## Plotting for CRUK0001_SU_T1-R2..
+[0m[96m## Plotting for CRUK0001_SU_T1-R3..
+[0m[95m[1m# [CBAF] Plotting the clustered B-allele frequency (BAF) for each sample in /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/plots/ballelefrequency_clustered.pdf
+[0m[96m## Plotting for CRUK0001_SU_T1-R1..
+[0m[96m## Plotting for CRUK0001_SU_T1-R2..
+[0m[96m## Plotting for CRUK0001_SU_T1-R3..
+[0m[95m[1m# [BB] Plotting RDR-BB for all samples in /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/plots/bb.pdf
+[0m[96m## Plotting for CRUK0001_SU_T1-R1..
+[0m[96m## Plotting for CRUK0001_SU_T1-R2..
+[0m[96m## Plotting for CRUK0001_SU_T1-R3..
+[0m[95m[1m# [CBB] Plotting clustered RDR-BB for all samples in /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/plots/bb_clustered.png
+[0m[93m[1m### Provide a .seg file to also plot CLUSTER
+[0m# Checking and parsing input arguments
+[92m
+	bbc: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/bbc/bulk.bbc
+	seg: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/bbc/bulk.seg
+	outdir: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/plots/1d2d
+	minbaf: None
+	maxbaf: None
+	minrdr: None
+	maxrdr: None
+	centers: True
+	centromeres: True
+	alpha: 1
+[0m[1m[95m[2026-Mar-18 20:00:51] Starting plotting
+[0m[1m[95m[2026-Mar-18 20:00:54] Done plotting
+[0m# Checking and parsing input arguments
+# Checking and parsing input arguments
+
+	solver: None
+	input: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/bbc/bulk
+	seg: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/bbc/bulk.seg
+	bbc: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/bbc/bulk.bbc
+	ln: 2
+	un: 6
+	clonal: None
+	ampdel: True
+	d: None
+	eD: 6
+	eT: 12
+	ts: 0.008
+	tc: 1
+	td: 0.01
+	tR: 0.08
+	tB: 0.04
+	mR: 0
+	mB: 0
+	limit: 0.6
+	g: 0.35
+	p: 400
+	j: 1
+	r: None
+	s: None
+	m: None
+	u: 0.03
+	f: None
+	M: 2
+	x: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/results
+	diploid: False
+	tetraploid: False
+	v: 2
+	binwise: False
+	purities: None
+
+	solver: None
+	input: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/bbc/bulk
+	seg: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/bbc/bulk.seg
+	bbc: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/bbc/bulk.bbc
+	ln: 2
+	un: 6
+	clonal: None
+	ampdel: True
+	d: None
+	eD: 6
+	eT: 12
+	ts: 0.008
+	tc: 1
+	td: 0.01
+	tR: 0.08
+	tB: 0.04
+	mR: 0
+	mB: 0
+	limit: 0.6
+	g: 0.35
+	p: 400
+	j: 1
+	r: None
+	s: None
+	m: None
+	u: 0.03
+	f: None
+	M: 2
+	x: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/results
+	diploid: False
+	tetraploid: False
+	v: 2
+	binwise: False
+	purities: None
+# Reading and parsing clustered bins in BBC file
+# Reading and parsing clustered bins in BBC file
+# Reading and parsing bin clusters in SEG file
+# Reading and parsing bin clusters in SEG file
+# Computing the cluster sizes
+# Computing the cluster sizes
+# Filtering clusters based on covered genome size and covered chromosomes
+# Filtering clusters based on covered genome size and covered chromosomes
+[96m# Selected clusters: 10, 14, 2, 7, 12, 15, 5, 8, 4, 1, 3, 6, 11, 9, 13
+[0m[96m## Features of selected clusters:
+[0m[96m## 10: SIZE= 27120283.0	#CHRS= 4	(RDR, BAF)= (1.0863140242949776, 0.5)-(1.0641251985195357, 0.5)-(1.1129207851188276, 0.5)
+## 14: SIZE= 51921555.0	#CHRS= 2	(RDR, BAF)= (1.09236052485556, 0.49831570473686676)-(1.279234688167311, 0.3943815794910047)-(1.1452482537533817, 0.5358527586263073)
+## 2: SIZE= 297258124.0	#CHRS= 7	(RDR, BAF)= (0.9812843064321161, 0.5)-(0.9262304211659711, 0.5)-(0.957985273791196, 0.5)
+## 7: SIZE= 252067150.0	#CHRS= 5	(RDR, BAF)= (0.9115701559813277, 0.4283844908864644)-(0.9117492605519074, 0.41867602806857335)-(0.8456530646566416, 0.3607136876275388)
+## 12: SIZE= 68599734.0	#CHRS= 3	(RDR, BAF)= (0.9885603963826384, 0.5039801188533588)-(1.0079281919781444, 0.522096548378111)-(0.861502502102862, 0.4133926482474455)
+## 15: SIZE= 25665123.0	#CHRS= 1	(RDR, BAF)= (1.1349209182588087, 0.4102291842680403)-(1.2267256613841047, 0.6060599602244655)-(1.1758489396642495, 0.3455431728951359)
+## 5: SIZE= 356705237.0	#CHRS= 12	(RDR, BAF)= (1.0007826619943834, 0.4292048680599365)-(0.9817360289572775, 0.3975613511017722)-(1.012935212384778, 0.35361727362473655)
+## 8: SIZE= 249194426.0	#CHRS= 6	(RDR, BAF)= (0.9267487717261712, 0.5)-(0.9231324148889267, 0.5)-(0.8420597215386356, 0.5)
+## 4: SIZE= 155927804.0	#CHRS= 3	(RDR, BAF)= (0.9838047516634535, 0.5)-(1.0352696826179868, 0.5)-(1.04356370968762, 0.5)
+## 1: SIZE= 444954198.0	#CHRS= 7	(RDR, BAF)= (0.9454897519887937, 0.5)-(0.9706820969618427, 0.5)-(0.9454808917874492, 0.5)
+## 3: SIZE= 389258020.0	#CHRS= 8	(RDR, BAF)= (1.0062996898458556, 0.5)-(0.9984494836709479, 0.5)-(0.993142046608191, 0.5)
+## 6: SIZE= 204038349.0	#CHRS= 5	(RDR, BAF)= (1.018856448146421, 0.5)-(1.0831515130685876, 0.5)-(1.0298498632296718, 0.5)
+## 11: SIZE= 58095921.0	#CHRS= 1	(RDR, BAF)= (1.3980000328864501, 0.4205200259868031)-(1.2197148552117383, 0.42897234531495954)-(1.496826280434941, 0.39044874243328714)
+## 9: SIZE= 142819919.0	#CHRS= 3	(RDR, BAF)= (1.0190475238899361, 0.47307221991213894)-(1.0211855611272058, 0.5910098578247948)-(1.0644222939462842, 0.3961062370794168)
+## 13: SIZE= 34044168.0	#CHRS= 1	(RDR, BAF)= (1.099438847040281, 0.3912411841477676)-(0.991695268157351, 0.5005918036573692)-(1.260437032695224, 0.3023230000197339)
+[0m## Neither "diploid" nor "tetraploid" was fixed. Model selection will be performed and the "clonal" argumentwill not be used for scaling.
+## Neither "diploid" nor "tetraploid" was fixed. Model selection will be performed and the "clonal" argumentwill not be used for scaling.
+# Finding the neutral diploid/tetraploid cluster
+# Finding the neutral diploid/tetraploid cluster
+[96m## Cluster selected as neutral (diploid/tetraploid) is 1
+[0m# Running diploid
+# Running diploid
+## Running diploid with 2 clones
+## Running diploid with 2 clones
+[92mComputed scaling factor gamma = 
+SAMPLE
+CRUK0001_SU_T1-R1    2.115326
+CRUK0001_SU_T1-R2    2.115306
+CRUK0001_SU_T1-R3    2.060407
+Name: 1, dtype: float64
+[0m[96m# Best objective found with 2 clones: 32.19323818695122
+[0m## Running diploid with 3 clones
+## Running diploid with 3 clones
+[92mComputed scaling factor gamma = 
+SAMPLE
+CRUK0001_SU_T1-R1    2.115326
+CRUK0001_SU_T1-R2    2.115306
+CRUK0001_SU_T1-R3    2.060407
+Name: 1, dtype: float64
+[0m[96m# Best objective found with 3 clones: 19.972592870380236
+[0m## Running diploid with 4 clones
+## Running diploid with 4 clones
+[92mComputed scaling factor gamma = 
+SAMPLE
+CRUK0001_SU_T1-R1    2.115326
+CRUK0001_SU_T1-R2    2.115306
+CRUK0001_SU_T1-R3    2.060407
+Name: 1, dtype: float64
+[0m[96m# Best objective found with 4 clones: 15.881957899770367
+[0m## Running diploid with 5 clones
+## Running diploid with 5 clones
+[92mComputed scaling factor gamma = 
+SAMPLE
+CRUK0001_SU_T1-R1    2.115326
+CRUK0001_SU_T1-R2    2.115306
+CRUK0001_SU_T1-R3    2.060407
+Name: 1, dtype: float64
+[0m[96m# Best objective found with 5 clones: 11.772133701680564
+[0m## Running diploid with 6 clones
+## Running diploid with 6 clones
+[92mComputed scaling factor gamma = 
+SAMPLE
+CRUK0001_SU_T1-R1    2.115326
+CRUK0001_SU_T1-R2    2.115306
+CRUK0001_SU_T1-R3    2.060407
+Name: 1, dtype: float64
+[0m[96m# Best objective found with 6 clones: 10.189179989712732
+[0m# Finding clonal clusters and their copy numbers
+# Finding clonal clusters and their copy numbers
+[96m## Found pattern of size 827324558.0: {'1': (2, 2), '15': (4, 2), '5': (3, 1)}
+[0m[96m## Chosen pattern of size 827324558.0: {'1': (2, 2), '15': (4, 2), '5': (3, 1)}
+[0m# Running tetraploid
+# Running tetraploid
+## Running tetraploid with 2 clones
+## Running tetraploid with 2 clones
+[92mComputed scaling factor gamma = 
+SAMPLE
+CRUK0001_SU_T1-R1    2.796761
+CRUK0001_SU_T1-R2    2.645298
+CRUK0001_SU_T1-R3    2.798618
+dtype: float64
+[0m[96m# Best objective found with 2 clones: 54.26595149435474
+[0m## Running tetraploid with 3 clones
+## Running tetraploid with 3 clones
+[92mComputed scaling factor gamma = 
+SAMPLE
+CRUK0001_SU_T1-R1    2.796761
+CRUK0001_SU_T1-R2    2.645298
+CRUK0001_SU_T1-R3    2.798618
+dtype: float64
+[0m[96m# Best objective found with 3 clones: 30.202620577390647
+[0m## Running tetraploid with 4 clones
+## Running tetraploid with 4 clones
+[92mComputed scaling factor gamma = 
+SAMPLE
+CRUK0001_SU_T1-R1    2.796761
+CRUK0001_SU_T1-R2    2.645298
+CRUK0001_SU_T1-R3    2.798618
+dtype: float64
+[0m[96m# Best objective found with 4 clones: 19.413644506747882
+[0m## Running tetraploid with 5 clones
+## Running tetraploid with 5 clones
+[92mComputed scaling factor gamma = 
+SAMPLE
+CRUK0001_SU_T1-R1    2.796761
+CRUK0001_SU_T1-R2    2.645298
+CRUK0001_SU_T1-R3    2.798618
+dtype: float64
+[0m[96m# Best objective found with 5 clones: 16.83300042928002
+[0m## Running tetraploid with 6 clones
+## Running tetraploid with 6 clones
+[92mComputed scaling factor gamma = 
+SAMPLE
+CRUK0001_SU_T1-R1    2.796761
+CRUK0001_SU_T1-R2    2.645298
+CRUK0001_SU_T1-R3    2.798618
+dtype: float64
+[0m[96m# Best objective found with 6 clones: 17.62422770062219
+[0m# Selecting best solution
+# Selecting best solution
+[96m## Scores approximating second derivative for diploid results
+[0m[96m## Diploid with 2 clones - OBJ: 32.19323818695122 - score: -0.029602860874192505
+## Diploid with 3 clones - OBJ: 19.972592870380236 - score: 0.17479044632403334
+## Diploid with 4 clones - OBJ: 15.881957899770367 - score: -0.053960730677056534
+## Diploid with 5 clones - OBJ: 11.772133701680564 - score: 0.1243069768942946
+## Diploid with 6 clones - OBJ: 10.189179989712732 - score: -0.2155338316670789
+[0m[96m## Scores approximating second derivative for tetraploid results
+[0m[96m## Tetraploid with 2 clones - OBJ: 54.26595149435474 - score: -0.06383045696724238
+## Tetraploid with 3 clones - OBJ: 30.202620577390647 - score: 0.08621345200239988
+## Tetraploid with 4 clones - OBJ: 19.413644506747882 - score: 0.22429046782874018
+## Tetraploid with 5 clones - OBJ: 16.83300042928002 - score: 0.1329293980102948
+## Tetraploid with 6 clones - OBJ: 17.62422770062219 - score: -0.35
+[0m[96m# The chosen diploid solution has 3 clones with OBJ: 19.972592870380236 and score: 0.17479044632403334
+[0m[96m## The related-diploid resulting files are copied to /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/results/chosen.diploid.bbc.ucn and /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/results/chosen.diploid.seg.ucn
+[0m[96m# The chosen tetraploid solution has 4 clones with OBJ: 19.413644506747882 and score: 0.22429046782874018
+[0m[96m## The related-tetraploid resulting files are copied to /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/results/chosen.tetraploid.bbc.ucn and /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/results/chosen.tetraploid.seg.ucn
+[0m[96m# The chosen solution is diploid with 3 clones and is written in /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/results/best.bbc.ucn and /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/results/best.seg.ucn
+[0m[95m[1m# Checking and parsing input arguments
+[0m[95m[1m# Read BBC.UCN files
+[0m[96m## Reading /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/results/best.bbc.ucn as best.bbc.ucn...
+[0m[95m[1m# Compute purity and tumor ploidy of each sample from each patient
+[0m[96m## PATIENT: best.bbc.ucn
+[0m[96m### SAMPLE: CRUK0001_SU_T1-R1 -- PURITY: 0.2940494713378933 -- PLOIDY: 2.3312678766719936 -- CLASSIFICATION: DIPLOID
+[0m[96m### SAMPLE: CRUK0001_SU_T1-R2 -- PURITY: 0.17265900339042195 -- PLOIDY: 2.3759300539166364 -- CLASSIFICATION: DIPLOID
+[0m[96m### SAMPLE: CRUK0001_SU_T1-R3 -- PURITY: 0.13392848106257726 -- PLOIDY: 2.4418848120233383 -- CLASSIFICATION: DIPLOID
+[0m[95m[1m# The estimated basic copy number for each patient is
+[0m[96m## best.bbc.ucn: 2
+[0m[95m[1m# Intra-tumor analysis
+[0m[95m[1m# Plotting total copy-number clone profiles in /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/summary/intratumor-clones-totalcn.pdf
+[0m[95m[1m# Plotting allele-specific copy-number clone profiles in /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/summary/intratumor-clones-allelecn.pdf
+[0m[95m[1m# Plotting total copy-number proportions in /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/summary/intratumor-copynumber-totalcn.pdf
+[0m[96m## Plotting for sample CRUK0001_SU_T1-R1...
+[0m[96m## Plotting for sample CRUK0001_SU_T1-R2...
+[0m[96m## Plotting for sample CRUK0001_SU_T1-R3...
+[0m[95m[1m# Plotting allele-specific copy-number proportions in /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/summary/intratumor-copynumber-allelecn.pdf
+[0m[96m## Plotting for sample CRUK0001_SU_T1-R1...
+[0m[96m## Plotting for sample CRUK0001_SU_T1-R2...
+[0m[96m## Plotting for sample CRUK0001_SU_T1-R3...
+[0m[95m[1m# Plotting clone profiles in /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/summary/intratumor-profiles.pdf
+[0m[95m[1m# Plotting reduced-clone profiles in /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/summary/intratumor-profilesreduced.pdf
+[0m[95m[1m# Plotting reduced mixtures in /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/summary/intratumor-mixtures.pdf
+[0m[95m[1m# Plotting reduced mixtures in /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/summary/intratumor-subclonality.pdf
+[0m# Checking and parsing input arguments
+[92m
+	input: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/results/best.bbc.ucn
+	outdir: /mnt/data/projects/COLO829/hatchet_CRUK0001_tracerx/summary/1d2d
+	minbaf: None
+	maxbaf: None
+	minfcn: None
+	maxfcn: None
+	bysample: True
+	centromeres: True
+[0m[92mPlotting copy-number states in 2D
+[0m[92mPlotting copy-number segments in 1D along the genome
+[0m[92mDone
+[0m

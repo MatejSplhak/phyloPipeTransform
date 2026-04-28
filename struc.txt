@@ -1,0 +1,4523 @@
+stability_eval_output/
+├── CRUK0001_20260418_104401
+│   ├── baseline_input.tsv
+│   ├── exp1_subsampling
+│   │   ├── sub100_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub100_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub100_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub60_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub60_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub60_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub80_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub80_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub80_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── subsampling_cluster_counts_raw.tsv
+│   │   ├── subsampling_pairwise_non_merged.tsv
+│   │   └── subsampling_pairwise_raw.tsv
+│   ├── exp2_vaf_noise
+│   │   ├── cross_noise_degradation_non_merged.tsv
+│   │   ├── cross_noise_degradation_raw.tsv
+│   │   ├── noise0_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── vaf_noise_cluster_counts_raw.tsv
+│   │   ├── vaf_noise_pairwise_non_merged.tsv
+│   │   └── vaf_noise_pairwise_raw.tsv
+│   ├── exp3_cluster_sensitivity
+│   │   ├── cluster_sensitivity_cluster_counts_raw.tsv
+│   │   ├── cluster_sensitivity_pairwise_non_merged.tsv
+│   │   ├── cluster_sensitivity_pairwise_raw.tsv
+│   │   ├── k10
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k6
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   └── k8
+│   │       ├── pyclone_clusters.h5
+│   │       ├── pyclone_clusters.tsv
+│   │       └── pyclone_postprocessed_non-merged.tsv
+│   ├── exp4_merge_consensus
+│   │   └── all_raw_pairwise.tsv
+│   ├── experiment_summary.json
+│   ├── merge_trigger_log.tsv
+│   └── run.log
+├── CRUK0001_20260418_182541
+│   ├── baseline_input.tsv
+│   ├── exp1_subsampling
+│   │   ├── sub100_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub100_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub100_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub60_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub60_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub60_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub80_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub80_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub80_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── subsampling_cluster_counts_merged.tsv
+│   │   ├── subsampling_cluster_counts_raw.tsv
+│   │   ├── subsampling_pairwise_merged.tsv
+│   │   ├── subsampling_pairwise_non_merged.tsv
+│   │   └── subsampling_pairwise_raw.tsv
+│   ├── exp2_vaf_noise
+│   │   ├── cross_noise_degradation_non_merged.tsv
+│   │   ├── cross_noise_degradation_raw.tsv
+│   │   ├── noise0_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── vaf_noise_cluster_counts_merged.tsv
+│   │   ├── vaf_noise_cluster_counts_raw.tsv
+│   │   ├── vaf_noise_pairwise_merged.tsv
+│   │   ├── vaf_noise_pairwise_non_merged.tsv
+│   │   └── vaf_noise_pairwise_raw.tsv
+│   ├── exp3_cluster_sensitivity
+│   │   ├── cluster_sensitivity_cluster_counts_merged.tsv
+│   │   ├── cluster_sensitivity_cluster_counts_raw.tsv
+│   │   ├── cluster_sensitivity_pairwise_merged.tsv
+│   │   ├── cluster_sensitivity_pairwise_non_merged.tsv
+│   │   ├── cluster_sensitivity_pairwise_raw.tsv
+│   │   ├── k10
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k6
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   └── k8
+│   │       ├── pyclone_clusters.h5
+│   │       ├── pyclone_clusters.tsv
+│   │       └── pyclone_postprocessed_non-merged.tsv
+│   ├── exp4_merge_consensus
+│   │   └── all_raw_pairwise.tsv
+│   ├── experiment_summary.json
+│   ├── merge_trigger_log.tsv
+│   └── run.log
+├── CRUK0001_20260419_214330
+│   ├── baseline_input.tsv
+│   ├── exp1_subsampling
+│   │   ├── sub100_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub100_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub100_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub60_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub60_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub60_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub80_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub80_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub80_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── subsampling_cluster_counts_merged.tsv
+│   │   ├── subsampling_cluster_counts_raw.tsv
+│   │   ├── subsampling_pairwise_merged.tsv
+│   │   ├── subsampling_pairwise_non_merged.tsv
+│   │   └── subsampling_pairwise_raw.tsv
+│   ├── exp2_vaf_noise
+│   │   ├── cross_noise_degradation_non_merged.tsv
+│   │   ├── cross_noise_degradation_raw.tsv
+│   │   ├── noise0_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── vaf_noise_cluster_counts_merged.tsv
+│   │   ├── vaf_noise_cluster_counts_raw.tsv
+│   │   ├── vaf_noise_pairwise_merged.tsv
+│   │   ├── vaf_noise_pairwise_non_merged.tsv
+│   │   └── vaf_noise_pairwise_raw.tsv
+│   ├── exp3_cluster_sensitivity
+│   │   ├── k10
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   └── k15
+│   │       └── pyclone_clusters.h5
+│   └── run.log
+├── CRUK0001_20260419_223914
+│   ├── baseline_input.tsv
+│   ├── exp1_subsampling
+│   │   ├── sub100_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub100_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub100_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub60_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub60_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub60_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub80_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub80_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub80_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── subsampling_cluster_counts_merged.tsv
+│   │   ├── subsampling_cluster_counts_raw.tsv
+│   │   ├── subsampling_pairwise_merged.tsv
+│   │   ├── subsampling_pairwise_non_merged.tsv
+│   │   └── subsampling_pairwise_raw.tsv
+│   ├── exp2_vaf_noise
+│   │   ├── cross_noise_degradation_non_merged.tsv
+│   │   ├── cross_noise_degradation_raw.tsv
+│   │   ├── noise0_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── vaf_noise_cluster_counts_merged.tsv
+│   │   ├── vaf_noise_cluster_counts_raw.tsv
+│   │   ├── vaf_noise_pairwise_merged.tsv
+│   │   ├── vaf_noise_pairwise_non_merged.tsv
+│   │   └── vaf_noise_pairwise_raw.tsv
+│   ├── exp3_cluster_sensitivity
+│   │   ├── cluster_sensitivity_cluster_counts_merged.tsv
+│   │   ├── cluster_sensitivity_cluster_counts_raw.tsv
+│   │   ├── cluster_sensitivity_pairwise_merged.tsv
+│   │   ├── cluster_sensitivity_pairwise_non_merged.tsv
+│   │   ├── cluster_sensitivity_pairwise_raw.tsv
+│   │   ├── k10
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   └── k15
+│   │       ├── pyclone_clusters.h5
+│   │       ├── pyclone_clusters.tsv
+│   │       ├── pyclone_postprocessed_merged.tsv
+│   │       └── pyclone_postprocessed_non-merged.tsv
+│   ├── exp4_merge_consensus
+│   │   └── all_raw_pairwise.tsv
+│   ├── experiment_summary.json
+│   ├── merge_trigger_log.tsv
+│   └── run.log
+├── CRUK0001_20260420_194710
+│   ├── baseline_input.tsv
+│   ├── exp1_subsampling
+│   │   ├── sub100_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub100_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub100_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub60_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub60_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub60_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub80_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub80_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub80_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── subsampling_cluster_counts_merged.tsv
+│   │   ├── subsampling_cluster_counts_raw.tsv
+│   │   ├── subsampling_pairwise_merged.tsv
+│   │   ├── subsampling_pairwise_non_merged.tsv
+│   │   └── subsampling_pairwise_raw.tsv
+│   ├── exp2_vaf_noise
+│   │   ├── cross_noise_degradation_non_merged.tsv
+│   │   ├── cross_noise_degradation_raw.tsv
+│   │   ├── noise0_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed999
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── vaf_noise_cluster_counts_merged.tsv
+│   │   ├── vaf_noise_cluster_counts_raw.tsv
+│   │   ├── vaf_noise_pairwise_merged.tsv
+│   │   ├── vaf_noise_pairwise_non_merged.tsv
+│   │   └── vaf_noise_pairwise_raw.tsv
+│   ├── exp3_cluster_sensitivity
+│   │   ├── cluster_sensitivity_cluster_counts_merged.tsv
+│   │   ├── cluster_sensitivity_cluster_counts_raw.tsv
+│   │   ├── cluster_sensitivity_pairwise_merged.tsv
+│   │   ├── cluster_sensitivity_pairwise_non_merged.tsv
+│   │   ├── cluster_sensitivity_pairwise_raw.tsv
+│   │   ├── k10
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   └── k15
+│   │       ├── pyclone_clusters.h5
+│   │       ├── pyclone_clusters.tsv
+│   │       ├── pyclone_postprocessed_merged.tsv
+│   │       └── pyclone_postprocessed_non-merged.tsv
+│   ├── exp4_merge_consensus
+│   │   └── all_raw_pairwise.tsv
+│   ├── experiment_summary.json
+│   ├── merge_trigger_log.tsv
+│   └── run.log
+├── CRUK0001_20260421_175434
+│   ├── baseline_input.tsv
+│   ├── exp1_subsampling
+│   │   ├── sub70_seed1087
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed1201
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed1342
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed1478
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed1593
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed1717
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed1834
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed1956
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed2073
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed2198
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed2314
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed2447
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed256
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed2563
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed2689
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed2801
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed2934
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed3057
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed3172
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed3298
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed3415
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed3537
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed3661
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed3784
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed389
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed3907
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed4023
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed4156
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed4278
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed4391
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed4517
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed4638
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed4762
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed4889
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed5013
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed512
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed5137
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed5264
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed5389
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed5512
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed5638
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed5761
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed5887
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed6013
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed637
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed741
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed853
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── sub70_seed964
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── subsampling_cluster_counts_merged.tsv
+│   │   ├── subsampling_cluster_counts_raw.tsv
+│   │   ├── subsampling_pairwise_merged.tsv
+│   │   ├── subsampling_pairwise_non_merged.tsv
+│   │   └── subsampling_pairwise_raw.tsv
+│   ├── exp2_vaf_noise
+│   │   ├── cross_noise_degradation_non_merged.tsv
+│   │   ├── cross_noise_degradation_raw.tsv
+│   │   ├── noise0_seed1087
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed1201
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed1342
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed1478
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed1593
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed1717
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed1834
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed1956
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed2073
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed2198
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed2314
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed2447
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed256
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed2563
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed2689
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed2801
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed2934
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed3057
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed3172
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed3298
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed3415
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed3537
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed3661
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed3784
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed389
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed3907
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed4023
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed4156
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed4278
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed4391
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed4517
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed4638
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed4762
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed4889
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed5013
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed512
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed5137
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed5264
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed5389
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed5512
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed5638
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed5761
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed5887
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed6013
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed637
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed741
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed853
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise0_seed964
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed1087
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed1201
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed1342
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed1478
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed1593
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed1717
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed1834
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed1956
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed2073
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed2198
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed2314
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed2447
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed256
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed2563
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed2689
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed2801
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed2934
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed3057
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed3172
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed3298
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed3415
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed3537
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed3661
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed3784
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed389
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed3907
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed4023
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed4156
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed4278
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed4391
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed4517
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed4638
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed4762
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed4889
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed5013
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed512
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed5137
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed5264
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed5389
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed5512
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed5638
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed5761
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed5887
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed6013
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed637
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed741
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed853
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise2_seed964
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed1087
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed1201
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed1342
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed1478
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed1593
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed1717
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed1834
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed1956
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed2073
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed2198
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed2314
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed2447
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed256
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed2563
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed2689
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed2801
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed2934
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed3057
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed3172
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed3298
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed3415
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed3537
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed3661
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed3784
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed389
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed3907
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed4023
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed4156
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed4278
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed4391
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed4517
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed4638
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed4762
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed4889
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed5013
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed512
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed5137
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed5264
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed5389
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed5512
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed5638
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed5761
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed5887
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed6013
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed637
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed741
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed853
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── noise5_seed964
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_input.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── vaf_noise_cluster_counts_merged.tsv
+│   │   ├── vaf_noise_cluster_counts_raw.tsv
+│   │   ├── vaf_noise_pairwise_merged.tsv
+│   │   ├── vaf_noise_pairwise_non_merged.tsv
+│   │   └── vaf_noise_pairwise_raw.tsv
+│   ├── exp3_cluster_sensitivity
+│   │   ├── cluster_sensitivity_cluster_counts_merged.tsv
+│   │   ├── cluster_sensitivity_cluster_counts_raw.tsv
+│   │   ├── cluster_sensitivity_pairwise_merged.tsv
+│   │   ├── cluster_sensitivity_pairwise_non_merged.tsv
+│   │   ├── cluster_sensitivity_pairwise_raw.tsv
+│   │   ├── k10_seed1087
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed1201
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed1342
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed1478
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed1593
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed1717
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed1834
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed1956
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed2073
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed2198
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed2314
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed2447
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed256
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed2563
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed2689
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed2801
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed2934
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed3057
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed3172
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed3298
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed3415
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed3537
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed3661
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed3784
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed389
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed3907
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed4023
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed4156
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed4278
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed4391
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed4517
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed4638
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed4762
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed4889
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed5013
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed512
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed5137
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed5264
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed5389
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed5512
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed5638
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed5761
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed5887
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed6013
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed637
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed741
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed853
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k10_seed964
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed1087
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed1201
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed1342
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed1478
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed1593
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed1717
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed1834
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed1956
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed2073
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed2198
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed2314
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed2447
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed256
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed2563
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed2689
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed2801
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed2934
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed3057
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed3172
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed3298
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed3415
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed3537
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed3661
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed3784
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed389
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed3907
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed4023
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed4156
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed4278
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed4391
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed4517
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed4638
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed4762
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed4889
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed5013
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed512
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed5137
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed5264
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed5389
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed5512
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed5638
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed5761
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed5887
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed6013
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed637
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed741
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed853
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k12_seed964
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed1087
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed1201
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed123
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed1342
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed1478
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed1593
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed1717
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed1834
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed1956
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed2073
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed2198
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed2314
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed2447
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed256
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed2563
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed2689
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed2801
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed2934
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed3057
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed3172
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed3298
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed3415
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed3537
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed3661
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed3784
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed389
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed3907
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed4023
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed4156
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed42
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed4278
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed4391
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed4517
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed4638
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed4762
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed4889
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed5013
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed512
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed5137
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed5264
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed5389
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed5512
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed5638
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed5761
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed5887
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed6013
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed637
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed741
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   ├── k15_seed853
+│   │   │   ├── pyclone_clusters.h5
+│   │   │   ├── pyclone_clusters.tsv
+│   │   │   ├── pyclone_postprocessed_merged.tsv
+│   │   │   └── pyclone_postprocessed_non-merged.tsv
+│   │   └── k15_seed964
+│   │       ├── pyclone_clusters.h5
+│   │       ├── pyclone_clusters.tsv
+│   │       ├── pyclone_postprocessed_merged.tsv
+│   │       └── pyclone_postprocessed_non-merged.tsv
+│   ├── exp4_merge_consensus
+│   │   └── all_raw_pairwise.tsv
+│   ├── experiment_summary.json
+│   ├── merge_trigger_log.tsv
+│   └── run.log
+└── CRUK0004_20260421_230026
+    ├── baseline_input.tsv
+    ├── exp1_subsampling
+    │   ├── sub70_seed1087
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed1201
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed123
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed1342
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed1478
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed1593
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed1717
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed1834
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed1956
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed2073
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed2198
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed2314
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed2447
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed256
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed2563
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed2689
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed2801
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed2934
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed3057
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed3172
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed3298
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed3415
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed3537
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed3661
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed3784
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed389
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed3907
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed4023
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed4156
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed42
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed4278
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed4391
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed4517
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed4638
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed4762
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed4889
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed5013
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed512
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed5137
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed5264
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed5389
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed5512
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed5638
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed5761
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed5887
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed6013
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed637
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed741
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed853
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── sub70_seed964
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── subsampling_cluster_counts_merged.tsv
+    │   ├── subsampling_cluster_counts_raw.tsv
+    │   ├── subsampling_pairwise_merged.tsv
+    │   ├── subsampling_pairwise_non_merged.tsv
+    │   └── subsampling_pairwise_raw.tsv
+    ├── exp2_vaf_noise
+    │   ├── cross_noise_degradation_non_merged.tsv
+    │   ├── cross_noise_degradation_raw.tsv
+    │   ├── noise0_seed1087
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed1201
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed123
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed1342
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed1478
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed1593
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed1717
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed1834
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed1956
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed2073
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed2198
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed2314
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed2447
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed256
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed2563
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed2689
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed2801
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed2934
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed3057
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed3172
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed3298
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed3415
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed3537
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed3661
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed3784
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed389
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed3907
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed4023
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed4156
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed42
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed4278
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed4391
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed4517
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed4638
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed4762
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed4889
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed5013
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed512
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed5137
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed5264
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed5389
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed5512
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed5638
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed5761
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed5887
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed6013
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed637
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed741
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed853
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise0_seed964
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed1087
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed1201
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed123
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed1342
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed1478
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed1593
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed1717
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed1834
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed1956
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed2073
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed2198
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed2314
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed2447
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed256
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed2563
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed2689
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed2801
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed2934
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed3057
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed3172
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed3298
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed3415
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed3537
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed3661
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed3784
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed389
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed3907
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed4023
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed4156
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed42
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed4278
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed4391
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed4517
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed4638
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed4762
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed4889
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed5013
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed512
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed5137
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed5264
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed5389
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed5512
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed5638
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed5761
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed5887
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed6013
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed637
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed741
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed853
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise2_seed964
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed1087
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed1201
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed123
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed1342
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed1478
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed1593
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed1717
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed1834
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed1956
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed2073
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed2198
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed2314
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed2447
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed256
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed2563
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed2689
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed2801
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed2934
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed3057
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed3172
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed3298
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed3415
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed3537
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed3661
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed3784
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed389
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed3907
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed4023
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed4156
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed42
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed4278
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed4391
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed4517
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed4638
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed4762
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed4889
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed5013
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed512
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed5137
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed5264
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed5389
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed5512
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed5638
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed5761
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed5887
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed6013
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed637
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed741
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed853
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── noise5_seed964
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_input.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── vaf_noise_cluster_counts_merged.tsv
+    │   ├── vaf_noise_cluster_counts_raw.tsv
+    │   ├── vaf_noise_pairwise_merged.tsv
+    │   ├── vaf_noise_pairwise_non_merged.tsv
+    │   └── vaf_noise_pairwise_raw.tsv
+    ├── exp3_cluster_sensitivity
+    │   ├── cluster_sensitivity_cluster_counts_merged.tsv
+    │   ├── cluster_sensitivity_cluster_counts_raw.tsv
+    │   ├── cluster_sensitivity_pairwise_merged.tsv
+    │   ├── cluster_sensitivity_pairwise_non_merged.tsv
+    │   ├── cluster_sensitivity_pairwise_raw.tsv
+    │   ├── k10_seed1087
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed1201
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed123
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed1342
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed1478
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed1593
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed1717
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed1834
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed1956
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed2073
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed2198
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed2314
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed2447
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed256
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed2563
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed2689
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed2801
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed2934
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed3057
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed3172
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed3298
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed3415
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed3537
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed3661
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed3784
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed389
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed3907
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed4023
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed4156
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed42
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed4278
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed4391
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed4517
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed4638
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed4762
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed4889
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed5013
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed512
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed5137
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed5264
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed5389
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed5512
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed5638
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed5761
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed5887
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed6013
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed637
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed741
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed853
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k10_seed964
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed1087
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed1201
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed123
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed1342
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed1478
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed1593
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed1717
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed1834
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed1956
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed2073
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed2198
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed2314
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed2447
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed256
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed2563
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed2689
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed2801
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed2934
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed3057
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed3172
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed3298
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed3415
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed3537
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed3661
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed3784
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed389
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed3907
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed4023
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed4156
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed42
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed4278
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed4391
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed4517
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed4638
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed4762
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed4889
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed5013
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed512
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed5137
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed5264
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed5389
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed5512
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed5638
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed5761
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed5887
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed6013
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed637
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed741
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed853
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k12_seed964
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed1087
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed1201
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed123
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed1342
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed1478
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed1593
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed1717
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed1834
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed1956
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed2073
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed2198
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed2314
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed2447
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed256
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed2563
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed2689
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed2801
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed2934
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed3057
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed3172
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed3298
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed3415
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed3537
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed3661
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed3784
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed389
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed3907
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed4023
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed4156
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed42
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed4278
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed4391
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed4517
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed4638
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed4762
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed4889
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed5013
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed512
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed5137
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed5264
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed5389
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed5512
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed5638
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed5761
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed5887
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed6013
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed637
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed741
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   ├── k15_seed853
+    │   │   ├── pyclone_clusters.h5
+    │   │   ├── pyclone_clusters.tsv
+    │   │   ├── pyclone_postprocessed_merged.tsv
+    │   │   └── pyclone_postprocessed_non-merged.tsv
+    │   └── k15_seed964
+    │       ├── pyclone_clusters.h5
+    │       ├── pyclone_clusters.tsv
+    │       ├── pyclone_postprocessed_merged.tsv
+    │       └── pyclone_postprocessed_non-merged.tsv
+    ├── exp4_merge_consensus
+    │   └── all_raw_pairwise.tsv
+    ├── experiment_summary.json
+    ├── merge_trigger_log.tsv
+    └── run.log
+
+844 directories, 3677 files

@@ -1,0 +1,41 @@
+[debug] Created transactional ClassFileManager with tempDir = C:\Users\splhak\Desktop\phyloPipeTransform\target\scala-2.13\classes.bak
+[debug] About to delete class files:
+[debug] 	PycloneViTool$$typecreator1$3.class
+[debug] 	ConipherTool$$typecreator1$1.class
+[debug] 	ConipherTool.class
+[debug] 	PycloneViTool$$typecreator2$1.class
+[debug] 	PycloneViTool$$typecreator1$1.class
+[debug] 	PycloneViTool$$typecreator1$2.class
+[debug] 	ConipherTool$.class
+[debug] 	PycloneViTool.class
+[debug] 	PycloneViTool$.class
+[debug] We backup class files:
+[debug] 	PycloneViTool$$typecreator1$3.class
+[debug] 	ConipherTool$$typecreator1$1.class
+[debug] 	ConipherTool.class
+[debug] 	PycloneViTool$$typecreator2$1.class
+[debug] 	PycloneViTool$$typecreator1$1.class
+[debug] 	PycloneViTool$$typecreator1$2.class
+[debug] 	ConipherTool$.class
+[debug] 	PycloneViTool.class
+[debug] 	PycloneViTool$.class
+[debug] Registering generated classes:
+[debug] 	PycloneViTool$$typecreator1$3.class
+[debug] 	CanopyTool$CnaResult$.class
+[debug] 	CanopyTool.class
+[debug] 	ConipherTool$$typecreator1$1.class
+[debug] 	ConipherTool.class
+[debug] 	CanopyConfig$.class
+[debug] 	PycloneViTool$ClusterVectorInfo$.class
+[debug] 	PycloneViTool$$typecreator2$1.class
+[debug] 	CanopyConfig.class
+[debug] 	CanopyTool$.class
+[debug] 	CanopyTool$$typecreator1$1.class
+[debug] 	PycloneViTool$ClusterVectorInfo.class
+[debug] 	CanopyTool$CnaResult.class
+[debug] 	PycloneViTool$$typecreator1$1.class
+[debug] 	PycloneViTool$$typecreator1$2.class
+[debug] 	ConipherTool$.class
+[debug] 	PycloneViTool.class
+[debug] 	PycloneViTool$.class
+[debug] Removing the temporary directory used for backing up class files: C:\Users\splhak\Desktop\phyloPipeTransform\target\scala-2.13\classes.bak
